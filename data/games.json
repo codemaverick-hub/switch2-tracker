@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:13:39.317114+00:00",
+  "updated": "2026-11-30T18:34:19.647290+00:00",
   "sources": {
     "summary": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=558942722",
     "details": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=764784245",
@@ -287,7 +287,7 @@
       "type": "t",
       "genre": "Action",
       "date": "Nov 30, 2026",
-      "status": "u",
+      "status": "r",
       "fmt": "k",
       "region": "var",
       "releases": {
@@ -307,7 +307,7 @@
       "type": "t",
       "genre": "Simulation",
       "date": "Nov 30, 2026",
-      "status": "u",
+      "status": "r",
       "fmt": "?",
       "region": "var",
       "releases": {
