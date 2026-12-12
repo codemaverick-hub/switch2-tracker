@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T22:59:01.767334+00:00",
+  "updated": "2026-12-12T21:43:15.215595+00:00",
   "sources": {
     "summary": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=558942722",
     "details": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=764784245",
     "wikipedia": "https://en.wikipedia.org/wiki/List_of_Nintendo_Switch_2_games"
   },
-  "count": 1110,
+  "count": 1111,
   "games": [
     {
       "title": "Moonlight Peaks - Nintendo Switch 2 Edition",
@@ -108,7 +108,7 @@
       },
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tklkfxiqugjzrosfjs3h",
-      "id": 1055
+      "id": 1056
     },
     {
       "title": "Ratatan: Day One Edition",
@@ -896,7 +896,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesninjagaideniithedarkswordofchaos/1x1_ConsoleArchivesNinjaGaidenIITheDarkSwordOfChaos_image500w.jpg",
-      "id": 1057
+      "id": 1058
     },
     {
       "title": "Weiß Schwarz Online",
@@ -915,7 +915,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1071
+      "id": 1072
     },
     {
       "title": "Pokemon Waves",
@@ -1516,7 +1516,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dbfnsvalkeyfimhuealc",
-      "id": 1063
+      "id": 1064
     },
     {
       "title": "The Lord of the Rings: War in the North Legacy Edition",
@@ -2052,14 +2052,14 @@
       "id": 30
     },
     {
-      "title": "Alphadia F",
+      "title": "Alphadia F – Nintendo Switch 2 Edition",
       "publisher": "Kemco",
       "developer": "Exe-Create",
-      "type": "t",
+      "type": "n",
       "genre": "Action",
-      "date": "TBA",
-      "status": "u",
-      "fmt": "?",
+      "date": "Dec 10, 2026",
+      "status": "r",
+      "fmt": "c",
       "region": "ww",
       "releases": {},
       "formats": {},
@@ -4585,10 +4585,10 @@
       "id": 178
     },
     {
-      "title": "Broken Sword II: The Smoking Mirror – Reforged",
+      "title": "Broken Sword II: The Smoking Mirror – Reforged – Nintendo Switch 2 Edition",
       "publisher": "Revolution Software",
       "developer": "Revolution Software",
-      "type": "t",
+      "type": "n",
       "genre": "Action",
       "date": "Jan 21, 2027",
       "status": "u",
@@ -13340,14 +13340,14 @@
       "id": 697
     },
     {
-      "title": "Palia – Nintendo Switch 2 Edition",
+      "title": "Palia",
       "publisher": "Singularity 6",
       "developer": "Singularity 6",
-      "type": "n",
+      "type": "t",
       "genre": "Action",
       "date": "Dec 8, 2026",
       "status": "r",
-      "fmt": "c",
+      "fmt": "?",
       "region": "ww",
       "releases": {},
       "formats": {},
@@ -18330,6 +18330,23 @@
       "id": 1053
     },
     {
+      "title": "Vivid World",
+      "publisher": "Asobism",
+      "developer": "Asobism",
+      "type": "t",
+      "genre": "Action",
+      "date": "Dec 24, 2026",
+      "status": "u",
+      "fmt": "?",
+      "region": "ww",
+      "releases": {},
+      "formats": {},
+      "editions": {},
+      "note": "",
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mariokartworld/2x1_NSwitch2_MarioKartWorld_image500w.jpg",
+      "id": 1054
+    },
+    {
       "title": "Voidling Bound",
       "publisher": "Hatchery Games",
       "developer": "Hatchery Games",
@@ -18344,7 +18361,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_ZenBound2_image500w.jpg",
-      "id": 1054
+      "id": 1055
     },
     {
       "title": "The Walking Dead: Streets of Survival",
@@ -18378,7 +18395,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ougvijjf4wturcsufwza",
-      "id": 1056
+      "id": 1057
     },
     {
       "title": "Wandering Sword – Nintendo Switch 2 Edition",
@@ -18386,7 +18403,7 @@
       "developer": "The Swordman",
       "type": "n",
       "genre": "Action",
-      "date": "Jan 21, 2027",
+      "date": "Mar 18, 2027",
       "status": "u",
       "fmt": "c",
       "region": "ww",
@@ -18395,7 +18412,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/swordofthesea/1x1_SwordOfTheSea_image500w.jpg",
-      "id": 1058
+      "id": 1059
     },
     {
       "title": "Wanderstop",
@@ -18412,7 +18429,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wanderstop_1/1x1_Wanderstop_image500w.jpg",
-      "id": 1059
+      "id": 1060
     },
     {
       "title": "Warframe",
@@ -18429,7 +18446,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/warframe/1x1_Warframe_image500w.jpg",
-      "id": 1060
+      "id": 1061
     },
     {
       "title": "Warhammer 40,000: Boltgun",
@@ -18446,7 +18463,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dbfnsvalkeyfimhuealc",
-      "id": 1061
+      "id": 1062
     },
     {
       "title": "Warhammer 40,000: Boltgun 2",
@@ -18463,7 +18480,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dbfnsvalkeyfimhuealc",
-      "id": 1062
+      "id": 1063
     },
     {
       "title": "Warhammer 40,000: Rogue Trader",
@@ -18480,7 +18497,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/warhammer40000roguetrader/1x1_Warhammer40000RogueTrader_image500w.jpg",
-      "id": 1064
+      "id": 1065
     },
     {
       "title": "Warhammer 40,000: Space Marine 2",
@@ -18497,7 +18514,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bh26aqwx4vj74zxc5xgo",
-      "id": 1065
+      "id": 1066
     },
     {
       "title": "Warhammer Age of Sigmar: Deathmaster",
@@ -18514,7 +18531,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_WarhammerAgeOfSigmarChampions_image500w.jpg",
-      "id": 1066
+      "id": 1067
     },
     {
       "title": "Warhammer Survivors",
@@ -18531,7 +18548,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/b1t5jbrex1vi9qdehxaf",
-      "id": 1067
+      "id": 1068
     },
     {
       "title": "Warota: I Live Next to The Demon King’s Castle LOL",
@@ -18548,7 +18565,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1068
+      "id": 1069
     },
     {
       "title": "Warrior Cats: Clans of the Forest",
@@ -18565,7 +18582,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/paa44qposwyb1ujqvg0s",
-      "id": 1069
+      "id": 1070
     },
     {
       "title": "We Are So Cooked",
@@ -18582,7 +18599,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1070
+      "id": 1071
     },
     {
       "title": "Werewolf: The Apocalypse - Rageborn",
@@ -18599,7 +18616,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_WerewolfTheApocalypsePurgatory_image500w.jpg",
-      "id": 1072
+      "id": 1073
     },
     {
       "title": "What Have You Done, Father?",
@@ -18616,7 +18633,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/gns6z4illzq20h5ygnad",
-      "id": 1073
+      "id": 1074
     },
     {
       "title": "Where the Seeds Fall",
@@ -18633,7 +18650,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kxutwggttqo9xinflwmn",
-      "id": 1074
+      "id": 1075
     },
     {
       "title": "White Creek",
@@ -18650,7 +18667,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_EnigmatisTheGhostsOfMapleCreek_image500w.jpg",
-      "id": 1075
+      "id": 1076
     },
     {
       "title": "Wild Hearts S",
@@ -18667,7 +18684,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wildheartss/2x1_WildHeartsS_image500w.jpg",
-      "id": 1076
+      "id": 1077
     },
     {
       "title": "Winds of Viridia",
@@ -18684,7 +18701,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/windsofviridia/1x1_WindsOfViridia_image500w.jpg",
-      "id": 1077
+      "id": 1078
     },
     {
       "title": "Winning Post 10 2026",
@@ -18701,7 +18718,7 @@
       "editions": {},
       "note": "",
       "art": "https://img-eshop.cdn.nintendo.net/i/bb8586c2a75f58f6651d5cc3c3f39c3d88dc0f45a906f8c013494da96d091ee1.jpg",
-      "id": 1078
+      "id": 1079
     },
     {
       "title": "Winning Post Dreams",
@@ -18718,7 +18735,7 @@
       "editions": {},
       "note": "",
       "art": "https://img-eshop.cdn.nintendo.net/i/bb8586c2a75f58f6651d5cc3c3f39c3d88dc0f45a906f8c013494da96d091ee1.jpg",
-      "id": 1079
+      "id": 1080
     },
     {
       "title": "Witch the Showdown",
@@ -18735,7 +18752,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/l3s4aqm2jbm9p9uplhhf",
-      "id": 1080
+      "id": 1081
     },
     {
       "title": "The Witch's Bakery",
@@ -18769,7 +18786,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/witchbrook_1/1x1_Witchbrook_image500w.jpg",
-      "id": 1081
+      "id": 1082
     },
     {
       "title": "The Witcher 3: Wild Hunt – Remastered",
@@ -18803,7 +18820,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wolongfallendynastycompleteedition/1x1_WoLongFallenDynastyCompleteEdition_image500w.jpg",
-      "id": 1083
+      "id": 1084
     },
     {
       "title": "Wo Long 2: Wings of Ember",
@@ -18820,7 +18837,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1082
+      "id": 1083
     },
     {
       "title": "Wobbly Life – Nintendo Switch 2 Edition",
@@ -18837,7 +18854,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wobblylifenintendoswitch2edition/1x1_WobblyLifeNintendoSwitch2Edition_image500w.jpg",
-      "id": 1084
+      "id": 1085
     },
     {
       "title": "The Wolf Among Us 2",
@@ -18871,7 +18888,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qwgpojahkzuoikbqs6pm",
-      "id": 1085
+      "id": 1086
     },
     {
       "title": "World Table Games & Games Collection 60+",
@@ -18888,7 +18905,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vfck24u7xrt7cyrly54v",
-      "id": 1086
+      "id": 1087
     },
     {
       "title": "Worms: Galactic Tactics",
@@ -18905,7 +18922,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1087
+      "id": 1088
     },
     {
       "title": "WWE 2K25",
@@ -18926,7 +18943,7 @@
       "editions": {},
       "note": "USA: Code in Box (retail box + download code) · EUR/AUS: Game-Key Card",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wwe2k25standardedition/2x1_WWE2K25StandardEdition_image500w.jpg",
-      "id": 1088
+      "id": 1089
     },
     {
       "title": "WWE 2K26",
@@ -18943,7 +18960,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/wwe2k26/1x1_Wwe2K26_image500w.jpg",
-      "id": 1089
+      "id": 1090
     },
     {
       "title": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
@@ -18960,7 +18977,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesdefinitiveeditionnintendoswitch2edition/1x1_XenobladeChroniclesDefinitiveEdition_NS2Edition_image500w.jpg",
-      "id": 1093
+      "id": 1094
     },
     {
       "title": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
@@ -18977,7 +18994,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles2nintendoswitch2edition/1x1_XenobladeChronicles2_NS2Edition_image500w.jpg",
-      "id": 1090
+      "id": 1091
     },
     {
       "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
@@ -18994,7 +19011,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles3nintendoswitch2edition/1x1_XenobladeChronicles3_NS2Edition_image500w.jpg",
-      "id": 1091
+      "id": 1092
     },
     {
       "title": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition",
@@ -19011,7 +19028,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechroniclesxdefnitiveeditionns2e/1x1_NSwitch2_XenobladeChroniclesXDefinitiveEdition_image500w.jpg",
-      "id": 1092
+      "id": 1093
     },
     {
       "title": "Xenoblade Genesis",
@@ -19028,7 +19045,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladegenesis/1x1_NSwitch2_XenobladeGenesis_LogoAndBG_image500w.jpg",
-      "id": 1094
+      "id": 1095
     },
     {
       "title": "Xenotilt: Hostile Pinball Action",
@@ -19045,7 +19062,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenotilthostilepinballaction_1/1x1_XenotiltHostilePinballAction_image500w.jpg",
-      "id": 1095
+      "id": 1096
     },
     {
       "title": "Yakuza 0 Director's Cut",
@@ -19062,7 +19079,7 @@
       "editions": {},
       "note": "Switch 2 exclusive port",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yakuza0directorscut/2x1_NSwitch2_Yakuza0DC_image500w.jpg",
-      "id": 1096
+      "id": 1097
     },
     {
       "title": "Yakuza Kiwami",
@@ -19079,7 +19096,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yakuzakiwami/1x1_YakuzaKiwami_image500w.jpg",
-      "id": 1097
+      "id": 1098
     },
     {
       "title": "Yakuza Kiwami 2",
@@ -19096,7 +19113,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yakuzakiwamiandyakuzakiwami2bundle/1x1_YakuzaKiwamiAndYakuzaKiwami2Bundle_image500w.jpg",
-      "id": 1098
+      "id": 1099
     },
     {
       "title": "Yakuza Kiwami 3 & Dark Ties",
@@ -19113,7 +19130,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yakuzakiwami3anddarkties/1x1_YakuzaKiwami3AndDarkTies_image500w.jpg",
-      "id": 1099
+      "id": 1100
     },
     {
       "title": "Yeah! You Want \"Those Games\", Right? So Here You Go! Now, Let's See You Clear Them!",
@@ -19130,7 +19147,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/urtkoa7agw04npl4zwpn",
-      "id": 1100
+      "id": 1101
     },
     {
       "title": "Yeah! You Want \"Those Games\", Right? So Here You Go! Now, Let's See You Clear Them! 2",
@@ -19147,7 +19164,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/urtkoa7agw04npl4zwpn",
-      "id": 1101
+      "id": 1102
     },
     {
       "title": "Yobarai Detective: Miasma Breaker – Nintendo Switch 2 Edition",
@@ -19164,7 +19181,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1103
+      "id": 1104
     },
     {
       "title": "Yo-kai Watch 2: Haunted Domain",
@@ -19181,7 +19198,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1102
+      "id": 1103
     },
     {
       "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
@@ -19198,7 +19215,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/s4pdovytjz9upi5lodfp",
-      "id": 1104
+      "id": 1105
     },
     {
       "title": "Yooka-Replaylee",
@@ -19215,7 +19232,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yookareplaylee/1x1_YookaReplaylee_image500w.jpg",
-      "id": 1105
+      "id": 1106
     },
     {
       "title": "Yoshi and the Mysterious Book",
@@ -19232,7 +19249,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yoshiandthemysteriousbook/1x1_NSwitch2_YoshiATMB_image500w.jpg",
-      "id": 1106
+      "id": 1107
     },
     {
       "title": "Ys VIII: Lacrimosa of Dana",
@@ -19249,7 +19266,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f7utdkrtzeyvkzr4tmay",
-      "id": 1107
+      "id": 1108
     },
     {
       "title": "Ys X: Proud Nordics",
@@ -19266,7 +19283,7 @@
       "editions": {},
       "note": "Japan released Summer 2025; West Jan 2026",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/ysxproudnordics/1x1_YsXProudNordics_image500w.jpg",
-      "id": 1108
+      "id": 1109
     },
     {
       "title": "Yu-Gi-Oh! Tag Force GX",
@@ -19283,7 +19300,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yugiohtagforcegx/1x1_YuGiOhTagForceGx_image500w.jpg",
-      "id": 1109
+      "id": 1110
     },
     {
       "title": "Zero Parades: Director's Cut",
@@ -19300,7 +19317,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/k9brzkkcfeyuhcjrcz2s",
-      "id": 1110
+      "id": 1111
     }
   ]
 }
