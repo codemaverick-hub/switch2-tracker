@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:43:15.215595+00:00",
+  "updated": "2026-12-13T21:01:24.850089+00:00",
   "sources": {
     "summary": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=558942722",
     "details": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=764784245",
@@ -11262,7 +11262,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TheBannerSaga_image500w.jpg",
       "id": 573
     },
     {
@@ -16399,7 +16399,7 @@
       "genre": "Action",
       "date": "Apr 2, 2027",
       "status": "u",
-      "fmt": "?",
+      "fmt": "k",
       "region": "ww",
       "releases": {},
       "formats": {},
