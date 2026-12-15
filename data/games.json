@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:01:24.850089+00:00",
+  "updated": "2026-12-15T00:46:53.488322+00:00",
   "sources": {
     "summary": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=558942722",
     "details": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=764784245",
@@ -5271,7 +5271,7 @@
       "type": "t",
       "genre": "Action",
       "date": "Dec 15, 2026",
-      "status": "u",
+      "status": "r",
       "fmt": "?",
       "region": "ww",
       "releases": {},
@@ -9069,7 +9069,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gravastar.png/330px-Gravastar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "id": 443
     },
     {
@@ -12078,7 +12078,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://upload.wikimedia.org/wikipedia/en/6/60/Monochrome_Mobius_-_Rights_and_Wrongs_Forgotten_English_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "id": 622
     },
     {
@@ -17221,7 +17221,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://upload.wikimedia.org/wikipedia/en/7/76/Talesoftheabyss_us.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "id": 930
     },
     {
@@ -19207,7 +19207,7 @@
       "type": "t",
       "genre": "Puzzle",
       "date": "Dec 15, 2026",
-      "status": "u",
+      "status": "r",
       "fmt": "?",
       "region": "ww",
       "releases": {},
