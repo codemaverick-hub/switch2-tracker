@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T16:47:45.090506+00:00",
+  "updated": "2026-12-17T12:32:19.098237+00:00",
   "sources": {
     "summary": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=558942722",
     "details": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=764784245",
     "wikipedia": "https://en.wikipedia.org/wiki/List_of_Nintendo_Switch_2_games"
   },
-  "count": 1116,
+  "count": 1117,
   "games": [
     {
       "title": "Moonlight Peaks - Nintendo Switch 2 Edition",
@@ -108,7 +108,7 @@
       },
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tklkfxiqugjzrosfjs3h",
-      "id": 1059
+      "id": 1060
     },
     {
       "title": "Ratatan: Day One Edition",
@@ -318,7 +318,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/powerwashsimulator2/1x1_PowerWashSimulator2_image500w.jpg",
-      "id": 921
+      "id": 922
     },
     {
       "title": "Hela: Of Mice and Magic - Harmony Edition",
@@ -425,7 +425,7 @@
       "genre": "Puzzle",
       "date": "Dec 10, 2026",
       "status": "r",
-      "fmt": "?",
+      "fmt": "k",
       "region": "ww",
       "releases": {
         "usa": "Dec 10, 2026",
@@ -459,7 +459,7 @@
       "editions": {},
       "note": "",
       "art": "https://img-eshop.cdn.nintendo.net/i/7a42ba98f7c9ad0580f426910cc899b0c58f95896813e4bcfd1c182ec5bfd397.jpg",
-      "id": 835
+      "id": 836
     },
     {
       "title": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
@@ -468,7 +468,7 @@
       "type": "t",
       "genre": "Action",
       "date": "Dec 17, 2026",
-      "status": "u",
+      "status": "r",
       "fmt": "?",
       "region": "jp",
       "releases": {
@@ -478,7 +478,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/etaa6mh6prd3tgsxj0ua",
-      "id": 1021
+      "id": 1022
     },
     {
       "title": "Borderlands 4",
@@ -605,7 +605,7 @@
       "editions": {},
       "note": "PvPvE; Switch 2 exclusive from FromSoftware / Nintendo",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theduskbloods/2x1_NSwitch2_TheDuskbloods_image500w.jpg",
-      "id": 954
+      "id": 955
     },
     {
       "title": "Enter the Gungeon 2",
@@ -852,7 +852,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_CyberProtocol_image500w.jpg",
-      "id": 824
+      "id": 825
     },
     {
       "title": "Starseeker: Astroneer Expeditions",
@@ -877,7 +877,7 @@
       "editions": {},
       "note": "",
       "art": "https://upload.wikimedia.org/wikipedia/en/a/a9/Astroneer_cover_art.jpg",
-      "id": 895
+      "id": 896
     },
     {
       "title": "Wandering Sword",
@@ -896,7 +896,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesninjagaideniithedarkswordofchaos/1x1_ConsoleArchivesNinjaGaidenIITheDarkSwordOfChaos_image500w.jpg",
-      "id": 1061
+      "id": 1062
     },
     {
       "title": "Weiß Schwarz Online",
@@ -915,7 +915,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1075
+      "id": 1076
     },
     {
       "title": "Pokemon Waves",
@@ -987,7 +987,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/shadowlabyrinthnintendoswitch2edition/2x1_ShadowLabyrinthNintendoSwitch2Edition_image500w.jpg",
-      "id": 943
+      "id": 944
     },
     {
       "title": "Adorable Adventures",
@@ -1213,7 +1213,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/darkauctionnintendoswitch2edition/1x1_DarkAuctionNintendoSwitch2Edition_image500w.jpg",
-      "id": 1002
+      "id": 1003
     },
     {
       "title": "007: First Light",
@@ -1317,7 +1317,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_JohnTheZombie_image500w.jpg",
-      "id": 966
+      "id": 967
     },
     {
       "title": "Kitaria Fables 2",
@@ -1413,7 +1413,7 @@
       "editions": {},
       "note": "",
       "art": "https://upload.wikimedia.org/wikipedia/en/3/3f/ShnIIIDayOne.jpg",
-      "id": 834
+      "id": 835
     },
     {
       "title": "Stardust: Wish of Witch",
@@ -1432,7 +1432,7 @@
       "editions": {},
       "note": "",
       "art": "https://img-eshop.cdn.nintendo.net/i/60a9ab62861bf0671b91fb3f9621b0f713a59a3d6929787448140208811ceacb.jpg",
-      "id": 893
+      "id": 894
     },
     {
       "title": "Sea of Stars: Sunset Edition",
@@ -1453,7 +1453,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/seaofstars/1x1_SeaOfStars_image500w.jpg",
-      "id": 819
+      "id": 820
     },
     {
       "title": "Final Fantasy VII Revelation",
@@ -1516,7 +1516,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dbfnsvalkeyfimhuealc",
-      "id": 1067
+      "id": 1068
     },
     {
       "title": "The Lord of the Rings: War in the North Legacy Edition",
@@ -1535,7 +1535,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/talesoftheshireathelordoftheringsgamens2e/1x1_TalesOfTheShireATheLordOfTheRingsGameNS2E_image500w.jpg",
-      "id": 975
+      "id": 976
     },
     {
       "title": "Order Up!!",
@@ -1573,7 +1573,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 816
+      "id": 817
     },
     {
       "title": "007 First Light - Deluxe Edition",
@@ -1794,7 +1794,7 @@
       "editions": {},
       "note": "",
       "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theadventuresofelliotthemillenniumtales/1x1_TheAdventuresOfElliotTheMillenniumTales_image500w.jpg",
-      "id": 944
+      "id": 945
     },
     {
       "title": "Aeterna Lucis",
@@ -2015,7 +2015,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 945
+      "id": 946
     },
     {
       "title": "Alphadia I & II – Nintendo Switch 2 Edition",
@@ -2168,7 +2168,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 946
+      "id": 947
     },
     {
       "title": "Anima: Gate of Memories 1 & 2 Remaster",
@@ -2304,7 +2304,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 947
+      "id": 948
     },
     {
       "title": "Arcade Archives 2: Ace Driver",
@@ -3647,7 +3647,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rgb6qjtlsc7zaauvhcnn",
-      "id": 948
+      "id": 949
     },
     {
       "title": "Asdivine Knot – Nintendo Switch 2 Edition",
@@ -4225,7 +4225,7 @@
       "editions": {},
       "note": "",
       "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/oczzvepy8643zvjyrxk5",
-      "id": 949
+      "id": 950
     },
     {
       "title": "BioEden",
@@ -4292,7 +4292,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Aardappel_Phytophthora_Fresco.jpg/330px-Aardappel_Phytophthora_Fresco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "id": 159
     },
     {
@@ -4955,7 +4955,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ewtpswwf7wgb2rcwjsra",
       "id": 200
     },
     {
@@ -4972,7 +4972,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/cavesofqud/1x1_CavesOfQud_image500w.jpg",
       "id": 201
     },
     {
@@ -4989,7 +4989,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/chillinbythefire/2x1_ChillinByTheFire_image500w.jpg",
       "id": 202
     },
     {
@@ -5006,7 +5006,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Chippy_image500w.jpg",
       "id": 203
     },
     {
@@ -5023,7 +5023,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/liatqqqsbw1nipgortyd",
       "id": 204
     },
     {
@@ -5040,7 +5040,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dua9zygykpx9jyyraqiz",
       "id": 205
     },
     {
@@ -5057,7 +5057,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/chromagun2dy_hard/1x1_ChromaGun2DyeHard_image500w.jpg",
       "id": 206
     },
     {
@@ -5074,7 +5074,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/citadelum/1x1_Citadelum_image500w.jpg",
       "id": 207
     },
     {
@@ -5091,7 +5091,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/twdsxjkn2yjflnxca49y",
       "id": 208
     },
     {
@@ -5108,7 +5108,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/citizensleepernintendoswitch2edition/1x1_CitizenSleeperNintendoSwitch2Edition_image500w.jpg",
       "id": 210
     },
     {
@@ -5125,7 +5125,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/citizensleeper2starwardvectornintendoswitch2edition/1x1_CitizenSleeper2StarwardVectorNintendoSwitch2Edition_image500w.jpg",
       "id": 209
     },
     {
@@ -5142,7 +5142,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cityhunter_1/1x1_CityHunter_image500w.jpg",
       "id": 211
     },
     {
@@ -5159,7 +5159,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cityhunter_1/1x1_CityHunter_image500w.jpg",
       "id": 212
     },
     {
@@ -5176,7 +5176,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tpo9zi2a5a3cfrj4bjag",
       "id": 213
     },
     {
@@ -5193,7 +5193,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kbgi9eohwdbhsoyqrekf",
       "id": 214
     },
     {
@@ -5210,7 +5210,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zue9voiyqr9uddmvidht",
       "id": 215
     },
     {
@@ -5227,7 +5227,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/coffeetalktokyo_1/1x1_CoffeeTalkTokyo_image500w.jpg",
       "id": 216
     },
     {
@@ -5244,7 +5244,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wgavkouxgcl5f3dmdiny",
       "id": 217
     },
     {
@@ -5261,7 +5261,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_ColorsLive_image500w.jpg",
       "id": 218
     },
     {
@@ -5278,7 +5278,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/gridlegendsdeluxeedition/1x1_GridLegendsDeluxeEdition_image500w.jpg",
       "id": 219
     },
     {
@@ -5295,7 +5295,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesbokosukawars/1x1_ConsoleArchivesBokosukaWars_image500w.jpg",
       "id": 220
     },
     {
@@ -5312,7 +5312,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lch6cvb3brgegp0y7bh1",
       "id": 221
     },
     {
@@ -5329,7 +5329,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/inuglynd7tym0dnczgjw",
       "id": 222
     },
     {
@@ -5346,7 +5346,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vktmb0a3bwfx4knxq235",
       "id": 256
     },
     {
@@ -5363,7 +5363,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jqgepzxhymnboyvpfkdl",
       "id": 257
     },
     {
@@ -5380,7 +5380,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivescoolboarders/1x1_ConsoleArchivesCoolBoarders_image500w.jpg",
       "id": 223
     },
     {
@@ -5397,7 +5397,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tiu7zkx8j1x2jdbxomb1",
       "id": 224
     },
     {
@@ -5414,7 +5414,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesdezaemon/1x1_ConsoleArchivesDezaemon_image500w.jpg",
       "id": 225
     },
     {
@@ -5431,7 +5431,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/iyknus3xukpuikzfpdv3",
       "id": 226
     },
     {
@@ -5448,7 +5448,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/v59rtuzi8arq3azzs4xv",
       "id": 258
     },
     {
@@ -5465,7 +5465,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rlshwcyfxlen6sxz14bh",
       "id": 227
     },
     {
@@ -5482,7 +5482,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zqpd69ep2osbvh4boxlv",
       "id": 259
     },
     {
@@ -5499,7 +5499,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesfireworkthrowerkantaros53stationsofthetokaido/1x1_ConsoleArchivesFireworkThrowerKantaros53StationsOfTheTokaido_image500w.jpg",
       "id": 228
     },
     {
@@ -5516,7 +5516,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/sdfq52nfebrbzzasbqjh",
       "id": 229
     },
     {
@@ -5533,7 +5533,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesshienryu/1x1_ConsoleArchivesShienryu_image500w.jpg",
       "id": 230
     },
     {
@@ -5550,7 +5550,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xfstlth7o7hnvbyyf6vq",
       "id": 231
     },
     {
@@ -5567,7 +5567,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesherculesnoeikouiitaitannometsubou/1x1_ConsoleArchivesHerculesNoEikouIITaitanNoMetsubou_image500w.jpg",
       "id": 232
     },
     {
@@ -5584,7 +5584,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesishinnoarashi/1x1_ConsoleArchivesIshinNoArashi_image500w.jpg",
       "id": 233
     },
     {
@@ -5601,7 +5601,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xblmh3iljqvxxwlhywrs",
       "id": 234
     },
     {
@@ -5618,7 +5618,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchiveslempereur/1x1_ConsoleArchivesLEmpereur_image500w.jpg",
       "id": 235
     },
     {
@@ -5635,7 +5635,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesthelegendofkage/1x1_ConsoleArchivesTheLegendOfKage_image500w.jpg",
       "id": 260
     },
     {
@@ -5652,7 +5652,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesmagmax/1x1_ConsoleArchivesMagmax_image500w.jpg",
       "id": 236
     },
     {
@@ -5669,7 +5669,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xfo77ov05e53iq6uoa1r",
       "id": 237
     },
     {
@@ -5686,7 +5686,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesmasterofmonstersdisciplesofgaia/1x1_ConsoleArchivesMasterOfMonstersDisciplesOfGaia_image500w.jpg",
       "id": 238
     },
     {
@@ -5703,7 +5703,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ecbsvqixbovhkcht6gkb",
       "id": 239
     },
     {
@@ -5737,7 +5737,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesninjagaideniithedarkswordofchaos/1x1_ConsoleArchivesNinjaGaidenIITheDarkSwordOfChaos_image500w.jpg",
       "id": 241
     },
     {
@@ -5754,7 +5754,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesninjagaideniiitheancientshipofdoom/1x1_ConsoleArchivesNinjaGaidenIiiTheAncientShipOfDoom_image500w.jpg",
       "id": 242
     },
     {
@@ -5771,7 +5771,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesninjakidii/1x1_ConsoleArchivesNinjaKid2_image500w.jpg",
       "id": 243
     },
     {
@@ -5788,7 +5788,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/k6n3nxclctomutjw3s7d",
       "id": 244
     },
     {
@@ -5805,7 +5805,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesnobunagasambition/1x1_ConsoleArchivesNobunagasAmbition_image500w.jpg",
       "id": 245
     },
     {
@@ -5822,7 +5822,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesnobunagasambition/1x1_ConsoleArchivesNobunagasAmbition_image500w.jpg",
       "id": 246
     },
     {
@@ -5839,7 +5839,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bm8nenbdembswj52oatr",
       "id": 247
     },
     {
@@ -5856,7 +5856,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesrhapsodyamusicaladventure/1x1_ConsoleArchivesRhapsodyAMusicalAdventure_image500w.jpg",
       "id": 249
     },
     {
@@ -5873,7 +5873,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tb7i1y6mnks6asbncwkn",
       "id": 248
     },
     {
@@ -5890,7 +5890,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/w38efcqohoncz23hw9yd",
       "id": 250
     },
     {
@@ -5907,7 +5907,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesrohgaarmorforce/1x1_ConsoleArchivesRohgaArmorForce_image500w.jpg",
       "id": 251
     },
     {
@@ -5924,7 +5924,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/consolearchivesseicross/1x1_ConsoleArchivesSeicross_image500w.jpg",
       "id": 252
     },
     {
@@ -5941,7 +5941,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivessonicwingsspecial/1x1_ConsoleArchivesSonicWingsSpecial_image500w.jpg",
       "id": 253
     },
     {
@@ -5958,7 +5958,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivestragtacticalrescueassaultgroup/1x1_ConsoleArchivesTragTacticalRescueAssaultGroup_image500w.jpg",
       "id": 254
     },
     {
@@ -5975,7 +5975,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesterracresta/1x1_ConsoleArchivesTerraCresta_image500w.jpg",
       "id": 255
     },
     {
@@ -5992,7 +5992,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivestoujinmakyoudenherculesnoe/1x1_ConsoleArchivesToujinmakyoudenHerculesNoE_image500w.jpg",
       "id": 261
     },
     {
@@ -6009,7 +6009,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lyzmwqn7kqdpptxf9akz",
       "id": 262
     },
     {
@@ -6026,7 +6026,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesufoadayinthelife/1x1_ConsoleArchivesUFOADayInTheLife_image500w.jpg",
       "id": 263
     },
     {
@@ -6043,7 +6043,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/edefcoxyqqubwlotxzcv",
       "id": 264
     },
     {
@@ -6060,7 +6060,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/c5zcjuiwz4he6wvrpzkq",
       "id": 265
     },
     {
@@ -6077,7 +6077,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/contentwarning_1/1x1_ContentWarning_image500w.jpg",
       "id": 266
     },
     {
@@ -6094,8 +6094,8 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
-      "id": 950
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pkomphwcnlasil7z4veb",
+      "id": 951
     },
     {
       "title": "Cookie Clicker",
@@ -6111,7 +6111,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/cookieclicker/2x1_CookieClicker_image500w.jpg",
       "id": 267
     },
     {
@@ -6128,7 +6128,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/j23lisytluremrd3er3r",
       "id": 268
     },
     {
@@ -6145,7 +6145,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/corekeeperns2e/1x1_CoreKeeperNS2E_image500w.jpg",
       "id": 269
     },
     {
@@ -6162,7 +6162,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_CorpseParty_image500w.jpg",
       "id": 270
     },
     {
@@ -6179,7 +6179,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ep4tk8jv28ymgfvztkzv",
       "id": 271
     },
     {
@@ -6196,7 +6196,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://img-eshop.cdn.nintendo.net/i/3f127fc645d45704d09d0746f30ab351d6aba6ad13a45179ec498fb9d6aff0fe.jpg",
       "id": 272
     },
     {
@@ -6213,7 +6213,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cozygrovens2e/1x1_CozyGroveNS2E_image500w.jpg",
       "id": 273
     },
     {
@@ -6230,7 +6230,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cozygrovecampspiritnintendoswitch2edition/1x1_CozyGroveCampSpiritNintendoSwitch2Edition_image500w.jpg",
       "id": 274
     },
     {
@@ -6247,7 +6247,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_CrazyBMXWorld_image500w.jpg",
       "id": 275
     },
     {
@@ -6264,7 +6264,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_DonutCounty_image500w.jpg",
       "id": 276
     },
     {
@@ -6281,8 +6281,8 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
-      "id": 951
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/t03inksjswdhx1my1kaw",
+      "id": 952
     },
     {
       "title": "Crisis Core: Final Fantasy VII Reunion",
@@ -6298,7 +6298,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/crisiscorefinalfantasyviireunion/1x1_CrisisCoreFinalFantasyVIIReunion_image500w.jpg",
       "id": 277
     },
     {
@@ -6315,7 +6315,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/croclegendofthegobbos/1x1_CrocLegendOfTheGobbosPlatinumEdition_image500w.jpg",
       "id": 279
     },
     {
@@ -6332,7 +6332,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jn3f2fxzxop9ttiqubq9",
       "id": 278
     },
     {
@@ -6349,7 +6349,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cronosthenewdawn/2x1_CronosTheNewDawn_image500w.jpg",
       "id": 280
     },
     {
@@ -6366,7 +6366,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dpalq0bx9axnt2db2dpi",
       "id": 281
     },
     {
@@ -6383,7 +6383,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/culdceptbeginsnintendoswitch2edition/1x1_CuldceptBeginsNintendoSwitch2Edition_image500w.jpg",
       "id": 282
     },
     {
@@ -6400,7 +6400,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rio8czbnvtfxdhi8edz5",
       "id": 283
     },
     {
@@ -6417,7 +6417,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/liesofpcompleteedition/1x1_LiesOfPCompleteEdition_image500w.jpg",
       "id": 284
     },
     {
@@ -6434,7 +6434,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tq3038vgnsjkijfwnwg1",
       "id": 285
     },
     {
@@ -6451,7 +6451,7 @@
       "formats": {},
       "editions": {},
       "note": "Full 64GB cartridge",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/cyberpunk2077ultimateedition/2x1_NSwitch2_Cyberpunk2077UE_image500w.jpg",
       "id": 286
     },
     {
@@ -6468,7 +6468,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_CytusAlpha_image500w.jpg",
       "id": 287
     },
     {
@@ -6485,7 +6485,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dtopia/1x1_DTopia_image500w.jpg",
       "id": 288
     },
     {
@@ -6502,7 +6502,7 @@
       "formats": {},
       "editions": {},
       "note": "Full cart in West; GKC in Japan",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/daemonxmachinatitanicscion/2x1_DaemonXMachinaTitanicScion_image500w.jpg",
       "id": 289
     },
     {
@@ -6536,7 +6536,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/damonandbaby/1x1_DamonAndBaby_image500w.jpg",
       "id": 291
     },
     {
@@ -6553,7 +6553,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rmenzirdqup3pzrpkwx4",
       "id": 293
     },
     {
@@ -6570,7 +6570,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/darkauctionnintendoswitch2edition/1x1_DarkAuctionNintendoSwitch2Edition_image500w.jpg",
       "id": 294
     },
     {
@@ -6587,7 +6587,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zaonw9ly4jwnswfkitbm",
       "id": 295
     },
     {
@@ -6604,7 +6604,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/davethedivernintendoswitch2edition/1x1_DaveTheDiverNintendoSwitch2Edition_image500w.jpg",
       "id": 297
     },
     {
@@ -6655,7 +6655,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lifxtebwnvn7miwlafim",
       "id": 300
     },
     {
@@ -6672,7 +6672,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/r7y9ugklinoica62km1g",
       "id": 301
     },
     {
@@ -6706,7 +6706,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/deadzonerogue/1x1_DeadzoneRogue_image500w.jpg",
       "id": 303
     },
     {
@@ -6723,7 +6723,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dearmeiwas/2x1_DearMeIWas_image500w.jpg",
       "id": 304
     },
     {
@@ -6740,7 +6740,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_Decapolice_image500w.jpg",
       "id": 305
     },
     {
@@ -6757,7 +6757,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zvy7tbngfl3la2d7v43y",
       "id": 306
     },
     {
@@ -6774,7 +6774,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/decollatedecoration/1x1_DecollateDecoration_image500w.jpg",
       "id": 307
     },
     {
@@ -6791,7 +6791,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/n30qtrzh6uqya5gtsjwj",
       "id": 308
     },
     {
@@ -6808,7 +6808,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/deltarune/2x1_Deltarune_image500w.jpg",
       "id": 309
     },
     {
@@ -6825,7 +6825,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/b1t5jbrex1vi9qdehxaf",
       "id": 310
     },
     {
@@ -6842,7 +6842,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/demeoxdungeonsanddragonsbattlemarked/1x1_DemeoXDungeonsAndDragonsBattlemarked_image500w.jpg",
       "id": 311
     },
     {
@@ -6876,7 +6876,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/demoncastlestorynintendoswitch2edition/1x1_DemonCastleStoryNintendoSwitch2Edition_image500w.jpg",
       "id": 313
     },
     {
@@ -6893,7 +6893,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/2x1_DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_image500w.jpg",
       "id": 314
     },
     {
@@ -6910,7 +6910,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/2x1_DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_image500w.jpg",
       "id": 315
     },
     {
@@ -6927,7 +6927,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/demonslayerkimetsunoyaibathehinokamichronicles2/2x1_DemonSlayerKimetsuNoYaibaTheHinokamiChronicles2_image500w.jpg",
       "id": 316
     },
     {
@@ -6944,7 +6944,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Loop_image500w.jpg",
       "id": 320
     },
     {
@@ -6961,7 +6961,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_ZombieDerby2_image500w.jpg",
       "id": 321
     },
     {
@@ -6978,7 +6978,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_Descenders_image500w.jpg",
       "id": 322
     },
     {
@@ -6995,7 +6995,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lby10mpcqxrh5lj1srw8",
       "id": 323
     },
     {
@@ -7012,7 +7012,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/destroyallhumans/1x1_DestroyAllHumans_image500w.jpg",
       "id": 324
     },
     {
@@ -7029,7 +7029,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/1x1_DevilMayCry5DevilHunterEdition_image500w.jpg",
       "id": 326
     },
     {
@@ -7046,7 +7046,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/zne8g74zy0mg5wtdwulo",
       "id": 327
     },
     {
@@ -7063,7 +7063,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jsmkyibzahkjx7c2mbca",
       "id": 328
     },
     {
@@ -7080,7 +7080,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/digimonstorytimestranger_1/1x1_DigimonStoryTimeStranger_image500w.jpg",
       "id": 329
     },
     {
@@ -7097,7 +7097,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dinkumnintendoswitch2edition/1x1_DinkumNintendoSwitch2Edition_image500w.jpg",
       "id": 330
     },
     {
@@ -7114,7 +7114,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaea7complete/1x1_Disgaea7Complete_image500w.jpg",
       "id": 331
     },
     {
@@ -7131,7 +7131,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disgaeamayhem/1x1_DisgaeaMayhem_image500w.jpg",
       "id": 332
     },
     {
@@ -7148,8 +7148,8 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
-      "id": 952
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/thedisneyafternooncollection/1x1_TheDisneyAfternoonCollection_image500w.jpg",
+      "id": 953
     },
     {
       "title": "Disney Dreamlight Valley – Nintendo Switch 2 Edition",
@@ -7165,7 +7165,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disneydreamlightvalleynintendoswitch2edition/1x1_DisneyDreamlightValleyNintendoSwitch2Edition_image500w.jpg",
       "id": 333
     },
     {
@@ -7182,7 +7182,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/disneyspeedstormnintendoswitch2edition/1x1_DisneySpeedstormNintendoSwitch2Edition_image500w.jpg",
       "id": 334
     },
     {
@@ -7199,7 +7199,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dispatchns2e/1x1_DispatchNS2E_image500w.jpg",
       "id": 336
     },
     {
@@ -7216,7 +7216,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/divinityoriginalsin2ns2e/1x1_DivinityOriginalSin2NS2E_image500w.jpg",
       "id": 337
     },
     {
@@ -7233,7 +7233,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/srkuvigadjtpakvkiqfy",
       "id": 338
     },
     {
@@ -7250,7 +7250,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_DokaponKingdomConnect_image500w.jpg",
       "id": 339
     },
     {
@@ -7267,7 +7267,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/donkey_kong_bananza/1x1_NSwitch2_DonkeyKongBananza_Launch_image500w.jpg",
       "id": 340
     },
     {
@@ -7284,7 +7284,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/consolearchivesninjagaideniiitheancientshipofdoom/1x1_ConsoleArchivesNinjaGaidenIiiTheAncientShipOfDoom_image500w.jpg",
       "id": 341
     },
     {
@@ -7301,7 +7301,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dosadivas_1/1x1_DosaDivas_image500w.jpg",
       "id": 342
     },
     {
@@ -7318,7 +7318,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragxdrive/2x1_NSwitch2_DragXDrive_image500w.jpg",
       "id": 343
     },
     {
@@ -7335,7 +7335,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonballsparkingzero_1/2x1_DragonBallSparkingZero_image500w.jpg",
       "id": 344
     },
     {
@@ -7352,7 +7352,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestiandiihd2dremake/1x1_DragonQuestIAndIIHD2DRemake_image500w.jpg",
       "id": 346
     },
     {
@@ -7369,7 +7369,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestviireimagined_1/1x1_DragonQuestVIIReimagined_image500w.jpg",
       "id": 348
     },
     {
@@ -7386,7 +7386,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestxisechoesofanelusiveagede/1x1_DragonQuestXiSEchoesOfAnElusiveAgeDE_EN_image500w.jpg",
       "id": 349
     },
     {
@@ -7403,7 +7403,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonquestheroestornekosmysterydungeonclassichd/1x1_DQHTornekosMysteryDungeonClassicHD_image500w.jpg",
       "id": 345
     },
     {
@@ -7420,7 +7420,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lj0i4doah9ic7lvjved9",
       "id": 347
     },
     {
@@ -7437,7 +7437,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/dragonruinsii/1x1_DragonRuinsII_image500w.jpg",
       "id": 350
     },
     {
@@ -7454,7 +7454,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dragonsdogma2darkarisen/1x1_DragonsDogma2DarkArisen_image500w.jpg",
       "id": 351
     },
     {
@@ -7471,7 +7471,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/drawking/1x1_DrawKing_image500w.jpg",
       "id": 352
     },
     {
@@ -7488,7 +7488,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dreaddelusion/1x1_DreadDelusion_image500w.jpg",
       "id": 353
     },
     {
@@ -7505,7 +7505,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kbq6oyjcoeiyh492wlkl",
       "id": 354
     },
     {
@@ -7522,7 +7522,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dreamtownislandnintendoswitch2edition/1x1_DreamTownIslandNintendoSwitch2Edition_image500w.jpg",
       "id": 355
     },
     {
@@ -7539,8 +7539,8 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
-      "id": 953
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thedrifternintendoswitch2edition/1x1_TheDrifterNintendoSwitch2Edition_image500w.jpg",
+      "id": 954
     },
     {
       "title": "Dumb Ways to Party",
@@ -7573,7 +7573,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TheSaviorsGang_image500w.jpg",
       "id": 357
     },
     {
@@ -7607,7 +7607,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dungeonvillage2nintendoswitch2edition/1x1_DungeonVillage2NintendoSwitch2Edition_image500w.jpg",
       "id": 359
     },
     {
@@ -7624,7 +7624,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pa8bf7s0ihdd0tvqw4hc",
       "id": 360
     },
     {
@@ -7641,7 +7641,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/duskfade/1x1_Duskfade_image500w.jpg",
       "id": 361
     },
     {
@@ -7658,7 +7658,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/lfk3vumqzo8jvci1xl6b",
       "id": 362
     },
     {
@@ -7675,7 +7675,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/dynastywarriorsorigins/1x1_DynastyWarriorsOrigins_image500w.jpg",
       "id": 363
     },
     {
@@ -7692,7 +7692,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/easportsfc26/1x1_NSwitch2_EaSportsFC26_202606_image500w.jpg",
       "id": 364
     },
     {
@@ -7709,7 +7709,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/easportsfc27/1x1_EASPORTSFC27_20260821_image500w.jpg",
       "id": 365
     },
     {
@@ -7726,7 +7726,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tpo9zi2a5a3cfrj4bjag",
       "id": 366
     },
     {
@@ -7743,7 +7743,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tpo9zi2a5a3cfrj4bjag",
       "id": 367
     },
     {
@@ -7760,7 +7760,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/l4h7ovupsafsfmsjjgdm",
       "id": 368
     },
     {
@@ -7811,7 +7811,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/eldenringtarnishededition/1x1_NSwitch2_EldenRing_image500w.jpg",
       "id": 371
     },
     {
@@ -7828,8 +7828,8 @@
       "formats": {},
       "editions": {},
       "note": "Physical Deluxe Edition = full cartridge. Digital Standard also available.",
-      "art": null,
-      "id": 955
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsivoblivionremastered/1x1_TheElderScrollsIVOblivionRemastered_image500w.jpg",
+      "id": 956
     },
     {
       "title": "The Elder Scrolls V: Skyrim Anniversary Edition",
@@ -7845,8 +7845,8 @@
       "formats": {},
       "editions": {},
       "note": "Code in Box — physical retail box contains download code only",
-      "art": null,
-      "id": 956
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theelderscrollsvskyrimanniversaryedition/1x1_TheElderScrollsVSkyrimAnniversaryEdition_image500w.jpg",
+      "id": 957
     },
     {
       "title": "The Eminence in Shadow: Phantom Echoes",
@@ -7862,8 +7862,8 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
-      "id": 957
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/gcl8gnsghr8ujrhm8amk",
+      "id": 958
     },
     {
       "title": "Ending the Happy Route",
@@ -7896,7 +7896,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/drgkapk7xclgjpmcg3o7",
       "id": 374
     },
     {
@@ -7913,7 +7913,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kbq6oyjcoeiyh492wlkl",
       "id": 375
     },
     {
@@ -7930,8 +7930,8 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
-      "id": 958
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TheEscapists2_image500w.jpg",
+      "id": 959
     },
     {
       "title": "Escape the Backrooms",
@@ -7947,7 +7947,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/escapethebackrooms_1/1x1_EscapeTheBackrooms_image500w.jpg",
       "id": 376
     },
     {
@@ -7964,7 +7964,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theprinceoftennisdokidokisurvivaleternalpassiontiebreakgamens2e/1x1_ThePrinceOfTennisDokiDokiSurvivalEternalPassionTieBreakGameNS2E_image500w.jpg",
       "id": 377
     },
     {
@@ -8050,7 +8050,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 959
+      "id": 960
     },
     {
       "title": "Exit Lab: 15 Rooms",
@@ -8135,7 +8135,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 960
+      "id": 961
     },
     {
       "title": "Fallen Fates",
@@ -8577,7 +8577,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 961
+      "id": 962
     },
     {
       "title": "Forever Ago",
@@ -8645,7 +8645,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 962
+      "id": 963
     },
     {
       "title": "Frog Sqwad",
@@ -8740,7 +8740,7 @@
       "genre": "Action",
       "date": "Jan 28, 2027",
       "status": "u",
-      "fmt": "?",
+      "fmt": "k",
       "region": "ww",
       "releases": {},
       "formats": {},
@@ -9121,7 +9121,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 963
+      "id": 964
     },
     {
       "title": "GRID Legends: Deluxe Edition",
@@ -9189,7 +9189,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 964
+      "id": 965
     },
     {
       "title": "Ground Zero Hero",
@@ -9886,7 +9886,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 965
+      "id": 966
     },
     {
       "title": "Inazuma Eleven RE",
@@ -9981,7 +9981,7 @@
       "genre": "Action",
       "date": "Apr 27, 2027",
       "status": "u",
-      "fmt": "?",
+      "fmt": "k",
       "region": "ww",
       "releases": {},
       "formats": {},
@@ -10141,7 +10141,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 967
+      "id": 968
     },
     {
       "title": "Jenny LeClue - Detectivu",
@@ -10702,7 +10702,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 968
+      "id": 969
     },
     {
       "title": "Layers of Fear: Final Masterpiece Edition",
@@ -10736,7 +10736,7 @@
       "editions": {},
       "note": "Game-Key Card (Switch 1 cart available separately)",
       "art": null,
-      "id": 969
+      "id": 970
     },
     {
       "title": "The Legend of Heroes: Trails from Zero",
@@ -10753,7 +10753,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 970
+      "id": 971
     },
     {
       "title": "The Legend of Heroes: Trails to Azure",
@@ -10770,7 +10770,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 971
+      "id": 972
     },
     {
       "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition",
@@ -10787,7 +10787,7 @@
       "editions": {},
       "note": "4K/60fps; free upgrade from NS1",
       "art": null,
-      "id": 972
+      "id": 973
     },
     {
       "title": "The Legend of Zelda: Ocarina of Time",
@@ -10804,7 +10804,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 973
+      "id": 974
     },
     {
       "title": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
@@ -10821,7 +10821,7 @@
       "editions": {},
       "note": "4K/60fps; free upgrade from NS1",
       "art": null,
-      "id": 974
+      "id": 975
     },
     {
       "title": "Lego Harry Potter Collection",
@@ -11611,9 +11611,9 @@
       "developer": "Capcom",
       "type": "t",
       "genre": "Platformer",
-      "date": "TBA",
+      "date": "Apr 23, 2027",
       "status": "u",
-      "fmt": "?",
+      "fmt": "k",
       "region": "ww",
       "releases": {},
       "formats": {},
@@ -11705,7 +11705,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 976
+      "id": 977
     },
     {
       "title": "Metal Gear Solid: Master Collection Vol. 2",
@@ -11858,7 +11858,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 977
+      "id": 978
     },
     {
       "title": "Mighty Cuphead Adventure",
@@ -12555,7 +12555,7 @@
       "editions": {},
       "note": "Digital only — Silver Lining",
       "art": null,
-      "id": 978
+      "id": 979
     },
     {
       "title": "The New Denpa Men",
@@ -12572,7 +12572,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 979
+      "id": 980
     },
     {
       "title": "Next: The Portopia Serial Murder Case",
@@ -13269,7 +13269,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 980
+      "id": 981
     },
     {
       "title": "Outlaws + Handful of Missions: Remaster – Nintendo Switch 2 Edition",
@@ -14026,7 +14026,7 @@
       "type": "t",
       "genre": "Action",
       "date": "Dec 17, 2026",
-      "status": "u",
+      "status": "r",
       "fmt": "?",
       "region": "ww",
       "releases": {},
@@ -14034,7 +14034,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 981
+      "id": 982
     },
     {
       "title": "Precognition",
@@ -14068,7 +14068,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 982
+      "id": 983
     },
     {
       "title": "The Prince of Tennis: Sweet School Festival 0-40 and more – Nintendo Switch 2 Edition",
@@ -14085,7 +14085,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 983
+      "id": 984
     },
     {
       "title": "Prinny Party: Going Overboard! — Nintendo Switch 2 Edition",
@@ -14391,7 +14391,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 984
+      "id": 985
     },
     {
       "title": "Ratatan",
@@ -14561,7 +14561,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 985
+      "id": 986
     },
     {
       "title": "Remothered: Broken Porcelain Remastered",
@@ -14850,7 +14850,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 986
+      "id": 987
     },
     {
       "title": "Rockbeasts",
@@ -14901,7 +14901,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 987
+      "id": 988
     },
     {
       "title": "Rogue Reigns",
@@ -14921,6 +14921,23 @@
       "id": 794
     },
     {
+      "title": "RollerCoaster Tycoon 3: Complete Edition",
+      "publisher": "Atari",
+      "developer": "Frontier Developments",
+      "type": "t",
+      "genre": "Action",
+      "date": "Dec 16, 2026",
+      "status": "r",
+      "fmt": "c",
+      "region": "ww",
+      "releases": {},
+      "formats": {},
+      "editions": {},
+      "note": "",
+      "art": null,
+      "id": 795
+    },
+    {
       "title": "RollerCoaster Tycoon Classic – Nintendo Switch 2 Edition",
       "publisher": "Atari",
       "developer": "Graphite Lab",
@@ -14935,7 +14952,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 795
+      "id": 796
     },
     {
       "title": "Rollin' Rascal",
@@ -14952,7 +14969,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 796
+      "id": 797
     },
     {
       "title": "Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition",
@@ -14969,7 +14986,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 797
+      "id": 798
     },
     {
       "title": "Romancing SaGa 3: Destinies United",
@@ -14986,7 +15003,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 798
+      "id": 799
     },
     {
       "title": "Rooftops & Alleys: The Parkour Game – Nintendo Switch 2 Edition",
@@ -15003,7 +15020,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 799
+      "id": 800
     },
     {
       "title": "Rotwood",
@@ -15020,7 +15037,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 800
+      "id": 801
     },
     {
       "title": "Rover's Tale",
@@ -15037,7 +15054,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 801
+      "id": 802
     },
     {
       "title": "Royal Revolt Survivors",
@@ -15054,7 +15071,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 802
+      "id": 803
     },
     {
       "title": "Rudolph the Red-Nosed Reindeer - Holiday Play Edition",
@@ -15071,7 +15088,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 803
+      "id": 804
     },
     {
       "title": "Rugby League 26",
@@ -15088,7 +15105,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 804
+      "id": 805
     },
     {
       "title": "The Rumble Fish 2 – Nintendo Switch 2 Edition",
@@ -15105,7 +15122,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 988
+      "id": 989
     },
     {
       "title": "Run for Money: Hunters vs. Runners! Can You Win as Either?",
@@ -15122,7 +15139,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 805
+      "id": 806
     },
     {
       "title": "Rune Factory: Guardians of Azuma – Nintendo Switch 2 Edition",
@@ -15139,7 +15156,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 806
+      "id": 807
     },
     {
       "title": "RuneScape: Dragonwilds",
@@ -15156,7 +15173,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 807
+      "id": 808
     },
     {
       "title": "Rushing Beat X: Return of Brawl Brothers",
@@ -15173,7 +15190,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 808
+      "id": 809
     },
     {
       "title": "RV There Yet?",
@@ -15190,7 +15207,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 809
+      "id": 810
     },
     {
       "title": "Sai-Kyo-Oh! Clash Battle Kings",
@@ -15207,7 +15224,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 810
+      "id": 811
     },
     {
       "title": "Sail Forth – Nintendo Switch 2 Edition",
@@ -15224,7 +15241,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 811
+      "id": 812
     },
     {
       "title": "Salt and Sacrilege",
@@ -15241,7 +15258,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 812
+      "id": 813
     },
     {
       "title": "Sayonara Wild Hearts – Nintendo Switch 2 Edition",
@@ -15258,7 +15275,7 @@
       "editions": {},
       "note": "NS2 Edition — released Apr 22, 2026",
       "art": null,
-      "id": 813
+      "id": 814
     },
     {
       "title": "Schrödinger's Call",
@@ -15275,7 +15292,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 814
+      "id": 815
     },
     {
       "title": "Scott Pilgrim EX",
@@ -15292,7 +15309,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 815
+      "id": 816
     },
     {
       "title": "Scritchy Scratchy",
@@ -15309,7 +15326,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 817
+      "id": 818
     },
     {
       "title": "Sea of Stars",
@@ -15326,7 +15343,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 818
+      "id": 819
     },
     {
       "title": "The Séance of Blake Manor",
@@ -15343,7 +15360,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 994
+      "id": 995
     },
     {
       "title": "Second Stone",
@@ -15360,7 +15377,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 820
+      "id": 821
     },
     {
       "title": "Seeker Eye",
@@ -15377,7 +15394,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 821
+      "id": 822
     },
     {
       "title": "Seina: A Tale of Spirits",
@@ -15394,7 +15411,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 822
+      "id": 823
     },
     {
       "title": "Sektori",
@@ -15411,7 +15428,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 823
+      "id": 824
     },
     {
       "title": "Shadow Labyrinth – Nintendo Switch 2 Edition",
@@ -15428,7 +15445,7 @@
       "editions": {},
       "note": "Code in Box (NS2 Edition) — retail box with download code; Switch 1 cart available separately. Free Switch 2 upgrade.",
       "art": null,
-      "id": 825
+      "id": 826
     },
     {
       "title": "Shadow of the Tomb Raider: Definitive Edition",
@@ -15445,7 +15462,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 826
+      "id": 827
     },
     {
       "title": "Shadow Tactics: Blades of the Shogun",
@@ -15462,7 +15479,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 827
+      "id": 828
     },
     {
       "title": "Shadow Tactics: Blades of the Shogun - Aiko's Choice",
@@ -15479,7 +15496,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 828
+      "id": 829
     },
     {
       "title": "ShantyTown",
@@ -15496,7 +15513,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 829
+      "id": 830
     },
     {
       "title": "Shape of Dreams",
@@ -15513,7 +15530,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 830
+      "id": 831
     },
     {
       "title": "ShapeHero Factory",
@@ -15530,7 +15547,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 831
+      "id": 832
     },
     {
       "title": "Shellbound",
@@ -15547,7 +15564,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 832
+      "id": 833
     },
     {
       "title": "Shelterra the Skyworld – Nintendo Switch 2 Edition",
@@ -15564,7 +15581,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 833
+      "id": 834
     },
     {
       "title": "Shin-chan: Me and the Professor on Summer Vacation – The Endless Seven-Day Journey",
@@ -15581,7 +15598,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 836
+      "id": 837
     },
     {
       "title": "Shin-chan: Shiro and the Coal Town",
@@ -15598,7 +15615,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 837
+      "id": 838
     },
     {
       "title": "Shine Post: Be Your Idol!",
@@ -15615,7 +15632,7 @@
       "editions": {},
       "note": "Japan exclusive (JP Direct reveal)",
       "art": null,
-      "id": 838
+      "id": 839
     },
     {
       "title": "Shinobi: Art of Venegance",
@@ -15632,7 +15649,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 839
+      "id": 840
     },
     {
       "title": "Shironeko Project Infinity",
@@ -15649,7 +15666,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 840
+      "id": 841
     },
     {
       "title": "Shrek 2 Remastered",
@@ -15666,7 +15683,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 841
+      "id": 842
     },
     {
       "title": "Shuten Order – Nintendo Switch 2 Edition",
@@ -15683,7 +15700,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 842
+      "id": 843
     },
     {
       "title": "Sid Meier's Civilization VII – Nintendo Switch 2 Edition",
@@ -15705,7 +15722,7 @@
       "editions": {},
       "note": "Code in Box — Switch 2 version is download code only; Switch 1 cart available separately",
       "art": null,
-      "id": 843
+      "id": 844
     },
     {
       "title": "Signal Veil",
@@ -15722,7 +15739,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 844
+      "id": 845
     },
     {
       "title": "Silly Polly Beast",
@@ -15739,7 +15756,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 845
+      "id": 846
     },
     {
       "title": "Silver Pines",
@@ -15756,7 +15773,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 846
+      "id": 847
     },
     {
       "title": "Simogo Legacy Collection – Nintendo Switch 2 Edition",
@@ -15773,7 +15790,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 847
+      "id": 848
     },
     {
       "title": "The Simpsons: Hit & Run",
@@ -15790,7 +15807,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 989
+      "id": 990
     },
     {
       "title": "SiN Reloaded – Nintendo Switch 2 Edition",
@@ -15807,7 +15824,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 848
+      "id": 849
     },
     {
       "title": "The Sinking City 2",
@@ -15824,7 +15841,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 990
+      "id": 991
     },
     {
       "title": "Skate Story",
@@ -15841,7 +15858,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 849
+      "id": 850
     },
     {
       "title": "Skatesterre",
@@ -15858,7 +15875,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 850
+      "id": 851
     },
     {
       "title": "The Sky Project: Land of Norris",
@@ -15875,7 +15892,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 991
+      "id": 992
     },
     {
       "title": "Sky the Scraper",
@@ -15892,7 +15909,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 851
+      "id": 852
     },
     {
       "title": "Skyship Quest Story – Nintendo Switch 2 Edition",
@@ -15909,7 +15926,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 852
+      "id": 853
     },
     {
       "title": "Slime Rancher 2",
@@ -15926,7 +15943,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 853
+      "id": 854
     },
     {
       "title": "The Slormancer Nintendo Switch 2 Edition",
@@ -15943,7 +15960,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 992
+      "id": 993
     },
     {
       "title": "Smalland: Survive the Wilds",
@@ -15960,7 +15977,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 855
+      "id": 856
     },
     {
       "title": "Smalland 2: Lost Realms",
@@ -15977,7 +15994,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 854
+      "id": 855
     },
     {
       "title": "Snack World: Reloaded",
@@ -15994,7 +16011,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 856
+      "id": 857
     },
     {
       "title": "Sniper Dan",
@@ -16011,7 +16028,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 857
+      "id": 858
     },
     {
       "title": "Snoopy & The Great Mystery Club",
@@ -16028,7 +16045,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 858
+      "id": 859
     },
     {
       "title": "SNØ: Ultimate Freeriding",
@@ -16045,7 +16062,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 860
+      "id": 861
     },
     {
       "title": "SnowRunner",
@@ -16062,7 +16079,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 859
+      "id": 860
     },
     {
       "title": "Solarpunk",
@@ -16079,7 +16096,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 861
+      "id": 862
     },
     {
       "title": "Soma – Nintendo Switch 2 Edition",
@@ -16096,7 +16113,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 862
+      "id": 863
     },
     {
       "title": "Sombras: Negative Frames",
@@ -16113,7 +16130,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 863
+      "id": 864
     },
     {
       "title": "Sonic Frontiers Definitive Edition",
@@ -16130,7 +16147,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 864
+      "id": 865
     },
     {
       "title": "Sonic Pico Park",
@@ -16147,7 +16164,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 865
+      "id": 866
     },
     {
       "title": "Sonic Racing: CrossWorlds – Nintendo Switch 2 Edition",
@@ -16164,7 +16181,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 866
+      "id": 867
     },
     {
       "title": "Sonic X Shadow Generations",
@@ -16181,7 +16198,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 867
+      "id": 868
     },
     {
       "title": "South of Midnight Weaver's Edition",
@@ -16198,7 +16215,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 868
+      "id": 869
     },
     {
       "title": "Sp(L/R)ite",
@@ -16215,7 +16232,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 869
+      "id": 870
     },
     {
       "title": "Space Warlord Baby Trading Simulator",
@@ -16232,7 +16249,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 870
+      "id": 871
     },
     {
       "title": "The Spectrum Retreat: Redux",
@@ -16249,7 +16266,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 993
+      "id": 994
     },
     {
       "title": "Spine",
@@ -16266,7 +16283,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 871
+      "id": 872
     },
     {
       "title": "Spirit Crossing",
@@ -16283,7 +16300,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 872
+      "id": 873
     },
     {
       "title": "Spirit Valor – Nintendo Switch 2 Edition",
@@ -16300,7 +16317,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 873
+      "id": 874
     },
     {
       "title": "Splatoon Raiders",
@@ -16317,7 +16334,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 874
+      "id": 875
     },
     {
       "title": "Split Fiction",
@@ -16338,7 +16355,7 @@
       "editions": {},
       "note": "Code in Box — retail box contains download code, no cartridge or GKC",
       "art": null,
-      "id": 875
+      "id": 876
     },
     {
       "title": "SpongeBob SquarePants: Titans of the Tide",
@@ -16355,7 +16372,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 876
+      "id": 877
     },
     {
       "title": "Spooky Spirit Shooting Gallery for Nintendo Switch 2",
@@ -16372,7 +16389,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 877
+      "id": 878
     },
     {
       "title": "Sports Camp: A 35-Game Adventure",
@@ -16389,7 +16406,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 878
+      "id": 879
     },
     {
       "title": "Sprawl Zero",
@@ -16406,7 +16423,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 879
+      "id": 880
     },
     {
       "title": "Spyder: Agent 8",
@@ -16423,7 +16440,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 880
+      "id": 881
     },
     {
       "title": "Spyro: A Realm Beyond",
@@ -16440,7 +16457,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 881
+      "id": 882
     },
     {
       "title": "Squirrel with a Gun",
@@ -16457,7 +16474,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 882
+      "id": 883
     },
     {
       "title": "Stage Fright",
@@ -16474,7 +16491,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 883
+      "id": 884
     },
     {
       "title": "Stage Tour",
@@ -16491,7 +16508,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 884
+      "id": 885
     },
     {
       "title": "Star Fox",
@@ -16508,7 +16525,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 885
+      "id": 886
     },
     {
       "title": "Star Ocean: The Second Story R",
@@ -16525,7 +16542,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 886
+      "id": 887
     },
     {
       "title": "Star Trek: Shadow Frontier",
@@ -16542,7 +16559,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 887
+      "id": 888
     },
     {
       "title": "Star Trek: Voyager – Across the Unknown",
@@ -16559,7 +16576,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 888
+      "id": 889
     },
     {
       "title": "Star Wars: Knights of the Old Republic Remake",
@@ -16576,7 +16593,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 890
+      "id": 891
     },
     {
       "title": "Star Wars Outlaws Gold Edition",
@@ -16593,7 +16610,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 889
+      "id": 890
     },
     {
       "title": "Starbites – Nintendo Switch 2 Edition",
@@ -16610,7 +16627,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 891
+      "id": 892
     },
     {
       "title": "Stardew Valley – Nintendo Switch 2 Edition",
@@ -16627,7 +16644,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 892
+      "id": 893
     },
     {
       "title": "Starsand Island",
@@ -16644,7 +16661,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 894
+      "id": 895
     },
     {
       "title": "Starship Troopers: Ultimate Bug War!",
@@ -16661,7 +16678,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 896
+      "id": 897
     },
     {
       "title": "Station Manager – Nintendo Switch 2 Edition",
@@ -16678,7 +16695,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 897
+      "id": 898
     },
     {
       "title": "Station to Station",
@@ -16695,7 +16712,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 898
+      "id": 899
     },
     {
       "title": "Steins;Gate: Octet of Shifting Space",
@@ -16712,7 +16729,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 900
+      "id": 901
     },
     {
       "title": "Steins;Gate Re:Boot",
@@ -16729,7 +16746,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 899
+      "id": 900
     },
     {
       "title": "Stellar Code",
@@ -16746,7 +16763,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 902
+      "id": 903
     },
     {
       "title": "Stellar Blade Complete Edition",
@@ -16763,7 +16780,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 901
+      "id": 902
     },
     {
       "title": "Step Theater",
@@ -16780,7 +16797,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 903
+      "id": 904
     },
     {
       "title": "Storm Lancers – Nintendo Switch 2 Edition",
@@ -16797,7 +16814,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 904
+      "id": 905
     },
     {
       "title": "Story of Seasons: Grand Bazaar – Nintendo Switch 2 Edition",
@@ -16814,7 +16831,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 905
+      "id": 906
     },
     {
       "title": "Storyteller: Special Edition",
@@ -16831,7 +16848,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 906
+      "id": 907
     },
     {
       "title": "Stray",
@@ -16848,7 +16865,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 907
+      "id": 908
     },
     {
       "title": "Street Fighter 6",
@@ -16865,7 +16882,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 908
+      "id": 909
     },
     {
       "title": "Subnautica – Nintendo Switch 2 Edition",
@@ -16882,7 +16899,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 909
+      "id": 910
     },
     {
       "title": "Subnautica: Below Zero – Nintendo Switch 2 Edition",
@@ -16899,7 +16916,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 910
+      "id": 911
     },
     {
       "title": "Sugardew Island – Nintendo Switch 2 Edition",
@@ -16916,7 +16933,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 911
+      "id": 912
     },
     {
       "title": "Suika Game Planet",
@@ -16933,7 +16950,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 912
+      "id": 913
     },
     {
       "title": "Suikoden I & II HD Remaster: Gate Rune and Dunan Unification Wars",
@@ -16950,7 +16967,7 @@
       "editions": {},
       "note": "Japan first release",
       "art": null,
-      "id": 913
+      "id": 914
     },
     {
       "title": "Sulfur",
@@ -16967,7 +16984,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 914
+      "id": 915
     },
     {
       "title": "Sumikkogurashi Welcome to Pokapoka Onsen",
@@ -16984,7 +17001,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 915
+      "id": 916
     },
     {
       "title": "Super Battle Golf",
@@ -17001,7 +17018,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 916
+      "id": 917
     },
     {
       "title": "Super Bomberman Collection – Nintendo Switch 2 Edition",
@@ -17018,7 +17035,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 917
+      "id": 918
     },
     {
       "title": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park",
@@ -17035,7 +17052,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 918
+      "id": 919
     },
     {
       "title": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
@@ -17052,7 +17069,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 919
+      "id": 920
     },
     {
       "title": "Super Meat Boy 3D",
@@ -17069,7 +17086,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 920
+      "id": 921
     },
     {
       "title": "Survival Kids",
@@ -17086,7 +17103,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 922
+      "id": 923
     },
     {
       "title": "Sushi Bar Moebius for Nintendo Switch 2",
@@ -17103,7 +17120,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 923
+      "id": 924
     },
     {
       "title": "Sword of the Sea",
@@ -17120,7 +17137,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 924
+      "id": 925
     },
     {
       "title": "System Shock",
@@ -17137,7 +17154,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 925
+      "id": 926
     },
     {
       "title": "System Shock 2: 25th Anniversary Remaster – Nintendo Switch 2 Edition",
@@ -17154,7 +17171,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 926
+      "id": 927
     },
     {
       "title": "Table Game World CCFolia for Nintendo Switch 2",
@@ -17171,7 +17188,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 927
+      "id": 928
     },
     {
       "title": "Talaka",
@@ -17188,7 +17205,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 928
+      "id": 929
     },
     {
       "title": "Tales from Toyotoki: Arrival of the Witch",
@@ -17205,7 +17222,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 929
+      "id": 930
     },
     {
       "title": "Tales of Arise – Beyond the Dawn Edition",
@@ -17222,7 +17239,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 930
+      "id": 931
     },
     {
       "title": "Tales of Eternia Remastered",
@@ -17239,7 +17256,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 931
+      "id": 932
     },
     {
       "title": "Tales of the Abyss Reprise",
@@ -17249,14 +17266,14 @@
       "genre": "Action RPG",
       "date": "TBA",
       "status": "u",
-      "fmt": "?",
+      "fmt": "k",
       "region": "ww",
       "releases": {},
       "formats": {},
       "editions": {},
       "note": "",
       "art": null,
-      "id": 932
+      "id": 933
     },
     {
       "title": "Tales of the Shire: A The Lord of the Rings Game Nintendo Switch 2 Edition",
@@ -17273,7 +17290,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 933
+      "id": 934
     },
     {
       "title": "Tamagotchi Plaza Nintendo Switch 2 Edition",
@@ -17290,7 +17307,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 934
+      "id": 935
     },
     {
       "title": "Tamer Town",
@@ -17307,7 +17324,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 935
+      "id": 936
     },
     {
       "title": "Tanuki: Pon's Summer",
@@ -17324,7 +17341,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 936
+      "id": 937
     },
     {
       "title": "TCG Card Shop Simulator",
@@ -17341,7 +17358,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 937
+      "id": 938
     },
     {
       "title": "Teenage Mutant Ninja Turtles: Splintered Fate – Nintendo Switch 2 Edition",
@@ -17358,7 +17375,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 939
+      "id": 940
     },
     {
       "title": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants – Ninja Edition",
@@ -17375,7 +17392,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 938
+      "id": 939
     },
     {
       "title": "Teeto",
@@ -17392,7 +17409,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 940
+      "id": 941
     },
     {
       "title": "Tenebris Somnia",
@@ -17409,7 +17426,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 941
+      "id": 942
     },
     {
       "title": "Tenjutsu",
@@ -17426,7 +17443,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 942
+      "id": 943
     },
     {
       "title": "Thermocline",
@@ -17443,7 +17460,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1000
+      "id": 1001
     },
     {
       "title": "They Are Billions",
@@ -17460,7 +17477,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1001
+      "id": 1002
     },
     {
       "title": "Threads of Time",
@@ -17477,7 +17494,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1003
+      "id": 1004
     },
     {
       "title": "Tianji: Shadow of the Ancients",
@@ -17494,7 +17511,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1004
+      "id": 1005
     },
     {
       "title": "Tiny Bookshop",
@@ -17511,7 +17528,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1005
+      "id": 1006
     },
     {
       "title": "Tiny Harbor Nintendo Switch 2 Edition",
@@ -17528,7 +17545,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1006
+      "id": 1007
     },
     {
       "title": "Titanium Court",
@@ -17545,7 +17562,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1007
+      "id": 1008
     },
     {
       "title": "To a T",
@@ -17562,7 +17579,7 @@
       "editions": {},
       "note": "Digital only — Annapurna Interactive",
       "art": null,
-      "id": 1008
+      "id": 1009
     },
     {
       "title": "Toem 2",
@@ -17579,7 +17596,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1009
+      "id": 1010
     },
     {
       "title": "Tokyo Scramble",
@@ -17596,7 +17613,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1010
+      "id": 1011
     },
     {
       "title": "Tomb Raider I–III Remastered",
@@ -17613,7 +17630,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1011
+      "id": 1012
     },
     {
       "title": "Tomb Raider: Definitive Edition",
@@ -17630,7 +17647,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1012
+      "id": 1013
     },
     {
       "title": "Tomb Raider: Legacy of Atlantis",
@@ -17647,7 +17664,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1013
+      "id": 1014
     },
     {
       "title": "Tomba! Special Edition",
@@ -17664,7 +17681,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1015
+      "id": 1016
     },
     {
       "title": "Tomba! 2: The Evil Swine Return Special Edition",
@@ -17681,7 +17698,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1014
+      "id": 1015
     },
     {
       "title": "Tomo: Endless Blue",
@@ -17698,7 +17715,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1016
+      "id": 1017
     },
     {
       "title": "Tony Hawk's Pro Skater 3 + 4",
@@ -17715,7 +17732,7 @@
       "editions": {},
       "note": "Code in Box (Switch 2) — confirmed via retailer listings",
       "art": null,
-      "id": 1017
+      "id": 1018
     },
     {
       "title": "Tormented Souls 2",
@@ -17732,7 +17749,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1018
+      "id": 1019
     },
     {
       "title": "Toshinden Collection",
@@ -17749,7 +17766,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1019
+      "id": 1020
     },
     {
       "title": "Total Chaos",
@@ -17766,7 +17783,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1020
+      "id": 1021
     },
     {
       "title": "Touhou Yukkuri Mountain – Nintendo Switch 2 Edition",
@@ -17783,7 +17800,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1022
+      "id": 1023
     },
     {
       "title": "The Touryst: Deluxe",
@@ -17800,7 +17817,7 @@
       "editions": {},
       "note": "Digital only — Shin'en Multimedia",
       "art": null,
-      "id": 995
+      "id": 996
     },
     {
       "title": "Toy Story 3: Complete Edition",
@@ -17817,7 +17834,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1023
+      "id": 1024
     },
     {
       "title": "Toy Story: Retro Roundup!",
@@ -17834,7 +17851,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1024
+      "id": 1025
     },
     {
       "title": "Trails in the Sky 1st Chapter – Nintendo Switch 2 Edition",
@@ -17851,7 +17868,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1025
+      "id": 1026
     },
     {
       "title": "Trails in the Sky 2nd Chapter – Nintendo Switch 2 Edition",
@@ -17868,7 +17885,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1026
+      "id": 1027
     },
     {
       "title": "Trine 6: Together in Time",
@@ -17885,7 +17902,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1027
+      "id": 1028
     },
     {
       "title": "Trinity Trigger DX",
@@ -17902,7 +17919,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1028
+      "id": 1029
     },
     {
       "title": "Trivia Murder Party 3",
@@ -17919,7 +17936,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1029
+      "id": 1030
     },
     {
       "title": "Tropico 7 – Special Edition",
@@ -17936,7 +17953,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1030
+      "id": 1031
     },
     {
       "title": "Truck-kun is Supporting Me from Another World?!",
@@ -17953,7 +17970,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1031
+      "id": 1032
     },
     {
       "title": "Truxton Extreme",
@@ -17970,7 +17987,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1032
+      "id": 1033
     },
     {
       "title": "Turok: Origins",
@@ -17987,7 +18004,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1033
+      "id": 1034
     },
     {
       "title": "Twin Peaks: The Game",
@@ -18004,7 +18021,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1034
+      "id": 1035
     },
     {
       "title": "Two Point Hospital: Full Health Collection",
@@ -18021,7 +18038,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1035
+      "id": 1036
     },
     {
       "title": "Two Point Museum",
@@ -18038,7 +18055,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1036
+      "id": 1037
     },
     {
       "title": "Twofold – Nintendo Switch 2 Edition",
@@ -18055,7 +18072,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1037
+      "id": 1038
     },
     {
       "title": "Ugly Within",
@@ -18072,7 +18089,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1038
+      "id": 1039
     },
     {
       "title": "Ultimate Sheep Raccoon",
@@ -18089,7 +18106,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1039
+      "id": 1040
     },
     {
       "title": "Un:Me",
@@ -18106,7 +18123,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1040
+      "id": 1041
     },
     {
       "title": "Unbeatable - Breakout Edition",
@@ -18123,7 +18140,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1041
+      "id": 1042
     },
     {
       "title": "Uncanyon",
@@ -18140,7 +18157,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1042
+      "id": 1043
     },
     {
       "title": "Under Par Golf Architect",
@@ -18157,7 +18174,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1043
+      "id": 1044
     },
     {
       "title": "Underward: Lastboss, Genius Gyaru Doctor",
@@ -18174,7 +18191,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1044
+      "id": 1045
     },
     {
       "title": "Unrailed 2: Back on Track – Nintendo Switch 2 Edition",
@@ -18191,7 +18208,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1045
+      "id": 1046
     },
     {
       "title": "Untarctica",
@@ -18208,7 +18225,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1046
+      "id": 1047
     },
     {
       "title": "Urban Myth Dissolution Center – Nintendo Switch 2 Edition",
@@ -18225,7 +18242,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1047
+      "id": 1048
     },
     {
       "title": "Utawarerumono: Past and Present Rediscovered",
@@ -18242,7 +18259,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1048
+      "id": 1049
     },
     {
       "title": "Vaewolf",
@@ -18259,7 +18276,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1049
+      "id": 1050
     },
     {
       "title": "Valheim",
@@ -18276,7 +18293,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1050
+      "id": 1051
     },
     {
       "title": "Valkyrie Saga",
@@ -18293,7 +18310,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1051
+      "id": 1052
     },
     {
       "title": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
@@ -18310,7 +18327,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1052
+      "id": 1053
     },
     {
       "title": "Village in the Shade",
@@ -18327,7 +18344,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1053
+      "id": 1054
     },
     {
       "title": "Villion: Code",
@@ -18344,7 +18361,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1054
+      "id": 1055
     },
     {
       "title": "Viractal: Will You Trust Your Party? – Nintendo Switch 2 Edition",
@@ -18361,7 +18378,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1055
+      "id": 1056
     },
     {
       "title": "Virtua Fighter 5 R.E.V.O. World Stage",
@@ -18378,7 +18395,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1056
+      "id": 1057
     },
     {
       "title": "Vivid World",
@@ -18395,7 +18412,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1057
+      "id": 1058
     },
     {
       "title": "Voidling Bound",
@@ -18412,7 +18429,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1058
+      "id": 1059
     },
     {
       "title": "The Walking Dead: Streets of Survival",
@@ -18429,7 +18446,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 996
+      "id": 997
     },
     {
       "title": "Waltz and Jam",
@@ -18446,7 +18463,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1060
+      "id": 1061
     },
     {
       "title": "Wandering Sword – Nintendo Switch 2 Edition",
@@ -18463,7 +18480,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1062
+      "id": 1063
     },
     {
       "title": "Wanderstop",
@@ -18480,7 +18497,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1063
+      "id": 1064
     },
     {
       "title": "Warframe",
@@ -18497,7 +18514,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1064
+      "id": 1065
     },
     {
       "title": "Warhammer 40,000: Boltgun",
@@ -18514,7 +18531,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1065
+      "id": 1066
     },
     {
       "title": "Warhammer 40,000: Boltgun 2",
@@ -18531,7 +18548,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1066
+      "id": 1067
     },
     {
       "title": "Warhammer 40,000: Rogue Trader",
@@ -18548,7 +18565,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1068
+      "id": 1069
     },
     {
       "title": "Warhammer 40,000: Space Marine 2",
@@ -18565,7 +18582,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1069
+      "id": 1070
     },
     {
       "title": "Warhammer Age of Sigmar: Deathmaster",
@@ -18582,7 +18599,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1070
+      "id": 1071
     },
     {
       "title": "Warhammer Survivors",
@@ -18599,7 +18616,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1071
+      "id": 1072
     },
     {
       "title": "Warota: I Live Next to The Demon King’s Castle LOL",
@@ -18616,7 +18633,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1072
+      "id": 1073
     },
     {
       "title": "Warrior Cats: Clans of the Forest",
@@ -18633,7 +18650,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1073
+      "id": 1074
     },
     {
       "title": "We Are So Cooked",
@@ -18650,7 +18667,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1074
+      "id": 1075
     },
     {
       "title": "Werewolf: The Apocalypse - Rageborn",
@@ -18667,7 +18684,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1076
+      "id": 1077
     },
     {
       "title": "What Have You Done, Father?",
@@ -18684,7 +18701,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1077
+      "id": 1078
     },
     {
       "title": "Where the Seeds Fall",
@@ -18701,11 +18718,11 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1078
+      "id": 1079
     },
     {
       "title": "Whisk",
-      "publisher": "Atari, ,, Shochiku",
+      "publisher": "Infogrames, ,, Shochiku Games",
       "developer": "Double Dusk",
       "type": "t",
       "genre": "Action",
@@ -18718,7 +18735,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1079
+      "id": 1080
     },
     {
       "title": "White Creek",
@@ -18735,7 +18752,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1080
+      "id": 1081
     },
     {
       "title": "Wild Hearts S",
@@ -18752,7 +18769,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1081
+      "id": 1082
     },
     {
       "title": "Winds of Viridia",
@@ -18769,7 +18786,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1082
+      "id": 1083
     },
     {
       "title": "Winning Post 10 2026",
@@ -18786,7 +18803,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1083
+      "id": 1084
     },
     {
       "title": "Winning Post Dreams",
@@ -18803,7 +18820,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1084
+      "id": 1085
     },
     {
       "title": "Witch the Showdown",
@@ -18820,7 +18837,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1085
+      "id": 1086
     },
     {
       "title": "The Witch's Bakery",
@@ -18837,7 +18854,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 997
+      "id": 998
     },
     {
       "title": "Witchbrook",
@@ -18854,7 +18871,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1086
+      "id": 1087
     },
     {
       "title": "The Witcher 3: Wild Hunt – Remastered",
@@ -18871,7 +18888,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 998
+      "id": 999
     },
     {
       "title": "Wo Long: Fallen Dynasty Complete Edition",
@@ -18888,7 +18905,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1088
+      "id": 1089
     },
     {
       "title": "Wo Long 2: Wings of Ember",
@@ -18905,7 +18922,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1087
+      "id": 1088
     },
     {
       "title": "Wobbly Life – Nintendo Switch 2 Edition",
@@ -18922,7 +18939,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1089
+      "id": 1090
     },
     {
       "title": "The Wolf Among Us 2",
@@ -18939,7 +18956,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 999
+      "id": 1000
     },
     {
       "title": "Wonderful Neoran Valley",
@@ -18956,7 +18973,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1090
+      "id": 1091
     },
     {
       "title": "Woodo – Nintendo Switch 2 Edition",
@@ -18973,7 +18990,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1091
+      "id": 1092
     },
     {
       "title": "World Table Games & Games Collection 60+",
@@ -18990,7 +19007,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1092
+      "id": 1093
     },
     {
       "title": "Worms: Galactic Tactics",
@@ -19007,7 +19024,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1093
+      "id": 1094
     },
     {
       "title": "WWE 2K25",
@@ -19028,7 +19045,7 @@
       "editions": {},
       "note": "USA: Code in Box (retail box + download code) · EUR/AUS: Game-Key Card",
       "art": null,
-      "id": 1094
+      "id": 1095
     },
     {
       "title": "WWE 2K26",
@@ -19045,7 +19062,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1095
+      "id": 1096
     },
     {
       "title": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
@@ -19062,7 +19079,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1099
+      "id": 1100
     },
     {
       "title": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
@@ -19079,7 +19096,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1096
+      "id": 1097
     },
     {
       "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
@@ -19096,7 +19113,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1097
+      "id": 1098
     },
     {
       "title": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition",
@@ -19113,7 +19130,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1098
+      "id": 1099
     },
     {
       "title": "Xenoblade Genesis",
@@ -19130,7 +19147,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1100
+      "id": 1101
     },
     {
       "title": "Xenotilt: Hostile Pinball Action",
@@ -19147,7 +19164,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1101
+      "id": 1102
     },
     {
       "title": "Yakuza 0 Director's Cut",
@@ -19164,7 +19181,7 @@
       "editions": {},
       "note": "Switch 2 exclusive port",
       "art": null,
-      "id": 1102
+      "id": 1103
     },
     {
       "title": "Yakuza Kiwami",
@@ -19181,7 +19198,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1103
+      "id": 1104
     },
     {
       "title": "Yakuza Kiwami 2",
@@ -19198,7 +19215,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1104
+      "id": 1105
     },
     {
       "title": "Yakuza Kiwami 3 & Dark Ties",
@@ -19215,7 +19232,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1105
+      "id": 1106
     },
     {
       "title": "Yeah! You Want \"Those Games\", Right? So Here You Go! Now, Let's See You Clear Them!",
@@ -19232,7 +19249,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1106
+      "id": 1107
     },
     {
       "title": "Yeah! You Want \"Those Games\", Right? So Here You Go! Now, Let's See You Clear Them! 2",
@@ -19249,7 +19266,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1107
+      "id": 1108
     },
     {
       "title": "Yobarai Detective: Miasma Breaker – Nintendo Switch 2 Edition",
@@ -19266,7 +19283,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1109
+      "id": 1110
     },
     {
       "title": "Yo-kai Watch 2: Haunted Domain",
@@ -19283,7 +19300,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1108
+      "id": 1109
     },
     {
       "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
@@ -19300,7 +19317,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1110
+      "id": 1111
     },
     {
       "title": "Yooka-Replaylee",
@@ -19317,7 +19334,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1111
+      "id": 1112
     },
     {
       "title": "Yoshi and the Mysterious Book",
@@ -19334,7 +19351,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1112
+      "id": 1113
     },
     {
       "title": "Ys VIII: Lacrimosa of Dana",
@@ -19351,7 +19368,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1113
+      "id": 1114
     },
     {
       "title": "Ys X: Proud Nordics",
@@ -19368,7 +19385,7 @@
       "editions": {},
       "note": "Japan released Summer 2025; West Jan 2026",
       "art": null,
-      "id": 1114
+      "id": 1115
     },
     {
       "title": "Yu-Gi-Oh! Tag Force GX",
@@ -19385,7 +19402,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1115
+      "id": 1116
     },
     {
       "title": "Zero Parades: Director's Cut",
@@ -19402,7 +19419,7 @@
       "editions": {},
       "note": "",
       "art": null,
-      "id": 1116
+      "id": 1117
     }
   ]
 }
