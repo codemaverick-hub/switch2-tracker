@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:27:51.117686+00:00",
+  "updated": "2026-12-22T13:37:49.139375+00:00",
   "sources": {
     "summary": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=558942722",
     "details": "https://docs.google.com/spreadsheets/d/1LEIJUOanvkKq9kv1fSOnD40GdE1Jt5LzSYsg8yAPmb8/export?format=csv&gid=764784245",
@@ -1991,7 +1991,7 @@
       "genre": "Action",
       "date": "TBA",
       "status": "u",
-      "fmt": "?",
+      "fmt": "k",
       "region": "ww",
       "releases": {},
       "formats": {},
@@ -2006,15 +2006,15 @@
       "developer": "One-O-One Games",
       "type": "t",
       "genre": "Action",
-      "date": "TBA",
-      "status": "u",
+      "date": "Dec 21, 2026",
+      "status": "r",
       "fmt": "?",
       "region": "ww",
       "releases": {},
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://img-eshop.cdn.nintendo.net/i/52af7b5e74e3c31750d7dc630347892a3f91b97fd1fa29e33058d590f938246f.jpg",
       "id": 956
     },
     {
@@ -5244,7 +5244,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/tpo9zi2a5a3cfrj4bjag",
       "id": 217
     },
     {
@@ -7039,7 +7039,7 @@
       "type": "t",
       "genre": "Action",
       "date": "Dec 22, 2026",
-      "status": "u",
+      "status": "r",
       "fmt": "?",
       "region": "ww",
       "releases": {},
@@ -8032,7 +8032,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/drgkapk7xclgjpmcg3o7",
       "id": 381
     },
     {
@@ -8049,7 +8049,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kbq6oyjcoeiyh492wlkl",
       "id": 382
     },
     {
@@ -8066,7 +8066,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TheEscapists2_image500w.jpg",
       "id": 970
     },
     {
@@ -8083,7 +8083,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/escapethebackrooms_1/1x1_EscapeTheBackrooms_image500w.jpg",
       "id": 383
     },
     {
@@ -8100,7 +8100,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theprinceoftennisdokidokisurvivaleternalpassiontiebreakgamens2e/1x1_ThePrinceOfTennisDokiDokiSurvivalEternalPassionTieBreakGameNS2E_image500w.jpg",
       "id": 384
     },
     {
@@ -8168,7 +8168,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f0jdzabixitniyyuy5af",
       "id": 388
     },
     {
@@ -8185,7 +8185,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ck5xk4mqfikmwsz9e3pn",
       "id": 389
     },
     {
@@ -8202,7 +8202,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/theexit8nintendoswitch2edition/1x1_TheExit8NintendoSwitch2Edition_image500w.jpg",
       "id": 971
     },
     {
@@ -8219,7 +8219,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/exitlab15rooms/1x1_ExitLab15Rooms_image500w.jpg",
       "id": 390
     },
     {
@@ -8236,7 +8236,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mkr2okl9sqahjztboy9c",
       "id": 391
     },
     {
@@ -8253,7 +8253,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/factorions2e/1x1_FactorioNS2E_image500w.jpg",
       "id": 392
     },
     {
@@ -8270,7 +8270,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fadingecho/1x1_FadingEcho_image500w.jpg",
       "id": 393
     },
     {
@@ -8287,7 +8287,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kxutwggttqo9xinflwmn",
       "id": 972
     },
     {
@@ -8304,7 +8304,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/lordsofthefallenii/1x1_LordsOfTheFallenII_image500w.jpg",
       "id": 394
     },
     {
@@ -8321,7 +8321,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fallout4anniversaryedition/1x1_Fallout4AnniversaryEdition_image500w.jpg",
       "id": 395
     },
     {
@@ -8338,7 +8338,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/f2e1kwpypas5on1mrxxh",
       "id": 396
     },
     {
@@ -8355,7 +8355,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/finalfantasyresonance/1x1_FinalFantasyResonance_image500w.jpg",
       "id": 398
     },
     {
@@ -8372,7 +8372,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fantasylifeinintendoswitch2edition/2x1_FantasyLifeiNintendoSwitch2Edition_EN_image500w.jpg",
       "id": 399
     },
     {
@@ -8389,7 +8389,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/devilmaycry5devilhunteredition/1x1_DevilMayCry5DevilHunterEdition_image500w.jpg",
       "id": 400
     },
     {
@@ -8423,7 +8423,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dssho5rjrprpahe7nv7a",
       "id": 402
     },
     {
@@ -8440,7 +8440,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vtfh5m0jz17sjafi8q3k",
       "id": 403
     },
     {
@@ -8457,7 +8457,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/farmingsimulatorsignatureedition/1x1_FarmingSimulatorSignatureEdition_image500w.jpg",
       "id": 404
     },
     {
@@ -8474,7 +8474,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fastfusion/2x1_FastFusion_image500w.jpg",
       "id": 405
     },
     {
@@ -8491,7 +8491,7 @@
       "formats": {},
       "editions": {},
       "note": "Known as PROJECT ZERO II in Europe",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fatalframeiicrimsonbutterflyremake/1x1_FatalFrameIICrimsonButterflyRemake_image500w.jpg",
       "id": 406
     },
     {
@@ -8508,7 +8508,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fatalfurycityofthewolvesstandardedition/1x1_FatalFuryCityOfTheWolvesStandardEdition_image500w.jpg",
       "id": 407
     },
     {
@@ -8525,7 +8525,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/figment1figment2/1x1_Figment1Figment2_image500w.jpg",
       "id": 409
     },
     {
@@ -8542,7 +8542,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/figment1figment2/1x1_Figment1Figment2_image500w.jpg",
       "id": 410
     },
     {
@@ -8559,7 +8559,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/finalfantasyviirebirth/1x1_FinalFantasyVIIRebirth_image500w.jpg",
       "id": 413
     },
     {
@@ -8576,7 +8576,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/finalfantasyviiremakeintegrade/1x1_NSwitch2_FinalFantasyVIIRemakeI_image500w.jpg",
       "id": 414
     },
     {
@@ -8593,7 +8593,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/finalfantasyxx2hdremaster/1x1_FinalFantasyXX2HDRemaster_image500w.jpg",
       "id": 416
     },
     {
@@ -8610,7 +8610,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/finalfantasyxivonline/1x1_FinalFantasyXIVOnline_image500w.jpg",
       "id": 417
     },
     {
@@ -8627,7 +8627,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/finalfantasyresonance/1x1_FinalFantasyResonance_image500w.jpg",
       "id": 411
     },
     {
@@ -8644,7 +8644,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/finalfantasytacticstheivalicechroniclesns2e/2x1_FinalFantasyTacticsTheIvaliceChroniclesNS2E_image500w.jpg",
       "id": 412
     },
     {
@@ -8661,7 +8661,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fireemblemfortunesweave/1x1_NSwitch2_FireEmblemFortunesWeave_image500w.jpg",
       "id": 418
     },
     {
@@ -8695,7 +8695,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fitnessboxing3yourpersonaltrainernintendoswitch2edition/1x1_NSwitch2_FitnessBoxing3NS2E_image500w.jpg",
       "id": 419
     },
     {
@@ -8712,7 +8712,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/floorplanpuzzleredroomsimulator/2x1_FloorPlanPuzzleRedRoomSimulator_image500w.jpg",
       "id": 421
     },
     {
@@ -8729,7 +8729,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_MyMagicFlorist_image500w.jpg",
       "id": 973
     },
     {
@@ -8746,7 +8746,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ow1py4oow7ivlbm5fiv3",
       "id": 422
     },
     {
@@ -8763,7 +8763,7 @@
       "formats": {},
       "editions": {},
       "note": "Free to play",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fortnite/1x1_Fortnite_20261001_image500w.jpg",
       "id": 423
     },
     {
@@ -8780,7 +8780,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mocwbg5oe3quoaemjgsa",
       "id": 424
     },
     {
@@ -8797,7 +8797,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thefoxswayhomenintendoswitch2edition/1x1_TheFoxsWayHomeNintendoSwitch2Edition_image500w.jpg",
       "id": 974
     },
     {
@@ -8814,7 +8814,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/rkheklczsrxqr3mtsfdv",
       "id": 425
     },
     {
@@ -8831,7 +8831,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fruitmountainpartynintendoswitch2edition/1x1_FruitMountainPartyNintendoSwitch2Edition_image500w.jpg",
       "id": 426
     },
     {
@@ -8848,7 +8848,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vjvntzf5mkx03p4fdd4s",
       "id": 428
     },
     {
@@ -8865,7 +8865,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/a3x8myoxll6jgosxcy6z",
       "id": 429
     },
     {
@@ -8882,7 +8882,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/fzformationz_1/1x1_FzFormationZ_image500w.jpg",
       "id": 430
     },
     {
@@ -8899,7 +8899,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/galguardiansservantsofthedark/2x1_NSwitchDS_GalGuardiansServantsOfTheDark_LogoOnly_image500w.jpg",
       "id": 431
     },
     {
@@ -8916,7 +8916,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/gamedevstoryns2e/1x1_GameDevStoryNS2E_image500w.jpg",
       "id": 432
     },
     {
@@ -8933,7 +8933,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/gearclubunlimited3/1x1_GearClubUnlimited3_image500w.jpg",
       "id": 433
     },
     {
@@ -8950,7 +8950,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/geckogods/1x1_GeckoGods_image500w.jpg",
       "id": 434
     },
     {
@@ -8967,7 +8967,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/anenglishhaunting/1x1_AnEnglishHaunting_image500w.jpg",
       "id": 435
     },
     {
@@ -9035,7 +9035,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/x8ozexio3c2s5echzsnk",
       "id": 439
     },
     {
@@ -9052,7 +9052,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/goatsimulator3/1x1_GoatSimulator3_image500w.jpg",
       "id": 441
     },
     {
@@ -9069,7 +9069,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://img-eshop.cdn.nintendo.net/i/1d8efb1727302025b5b02a7f3a921c7a0f004db543ed13b97ac33c2b340ebd49.jpg",
       "id": 442
     },
     {
@@ -9086,7 +9086,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/k7v5tthp3wcn6h5egcnk",
       "id": 443
     },
     {
@@ -9103,7 +9103,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_GoblinSword_image500w.jpg",
       "id": 444
     },
     {
@@ -9120,7 +9120,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/usialmigaesmruhanyxv",
       "id": 445
     },
     {
@@ -9137,7 +9137,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_GolfWithYourFriends_image500w.jpg",
       "id": 446
     },
     {
@@ -9154,7 +9154,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/goodnightuniverse/1x1_GoodnightUniverse_image500w.jpg",
       "id": 447
     },
     {
@@ -9171,7 +9171,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_GothicClassic_image500w.jpg",
       "id": 448
     },
     {
@@ -9188,7 +9188,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/granbluefantasyrelinkendlessragnarok/1x1_GranblueFantasyRelinkEndlessRagnarok_image500w.jpg",
       "id": 450
     },
     {
@@ -9205,7 +9205,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/umsvkrtdwbhbcl63es9i",
       "id": 449
     },
     {
@@ -9239,7 +9239,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/auqbqpm35yjzsfnfcnrz",
       "id": 452
     },
     {
@@ -9256,7 +9256,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_GravityCircuit_image500w.jpg",
       "id": 453
     },
     {
@@ -9273,7 +9273,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/db6r8wadnmsabftjvw7y",
       "id": 975
     },
     {
@@ -9290,7 +9290,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/gridlegendsdeluxeedition/1x1_GridLegendsDeluxeEdition_image500w.jpg",
       "id": 454
     },
     {
@@ -9307,7 +9307,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/grimtrials/1x1_GrimTrials_image500w.jpg",
       "id": 455
     },
     {
@@ -9324,7 +9324,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/kaf1htsog2rqbwdyvksj",
       "id": 456
     },
     {
@@ -9341,7 +9341,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fygh7ipd5u20pac7hxbo",
       "id": 976
     },
     {
@@ -9358,7 +9358,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qrr1ayruhyakt50vpcfu",
       "id": 457
     },
     {
@@ -9375,7 +9375,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/gunvoltchroniclesluminousavengerix12dualcollectionns2e/1x1_GunvoltChroniclesLuminousAvengerIx12DualCollectionNS2E_image500w.jpg",
       "id": 458
     },
     {
@@ -9392,7 +9392,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/gunvoltchroniclesluminousavengerix12dualcollectionns2e/1x1_GunvoltChroniclesLuminousAvengerIx12DualCollectionNS2E_image500w.jpg",
       "id": 459
     },
     {
@@ -9409,7 +9409,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hadesiinintendoswitch2edition/1x1_NSwitch2_HadesIINintendoSwitch2Edition_image500w.jpg",
       "id": 460
     },
     {
@@ -9426,7 +9426,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/handyhockey/2x1_HandyHockey_image500w.jpg",
       "id": 461
     },
     {
@@ -9460,7 +9460,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/znfwwy4u8i5igkwqs2n3",
       "id": 463
     },
     {
@@ -9477,7 +9477,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/syrkg5umd5somniuf8i9",
       "id": 464
     },
     {
@@ -9494,7 +9494,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vfck24u7xrt7cyrly54v",
       "id": 465
     },
     {
@@ -9511,7 +9511,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/haste/1x1_Haste_image500w.jpg",
       "id": 466
     },
     {
@@ -9528,7 +9528,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_HatsuneMikuLogicPaintS_image500w.jpg",
       "id": 467
     },
     {
@@ -9545,7 +9545,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hauntedpaws_1/1x1_HauntedPaws_image500w.jpg",
       "id": 468
     },
     {
@@ -9562,7 +9562,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/mihifc62p8tvvwqeqvrx",
       "id": 469
     },
     {
@@ -9579,7 +9579,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/heavehoheaveho2bundle/1x1_HeaveHoHeaveHo2Bundle_image500w.jpg",
       "id": 470
     },
     {
@@ -9596,7 +9596,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/abm9532i41xx5bn4tkbw",
       "id": 471
     },
     {
@@ -9613,7 +9613,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fulaffyphxr5xsfwexra",
       "id": 473
     },
     {
@@ -9630,7 +9630,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/hellokittyandfriendfreezetagparty/1x1_HelloKittyAndFriendFreezeTagParty_image500w.jpg",
       "id": 474
     },
     {
@@ -9647,7 +9647,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hellokittyislandadventurens2e/1x1_HelloKittyIslandAdventureNS2E_image500w.jpg",
       "id": 475
     },
     {
@@ -9664,7 +9664,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ud15qvtzdv5qc9b8bvdk",
       "id": 477
     },
     {
@@ -9681,7 +9681,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/highonlife2/1x1_HighOnLife2_image500w.jpg",
       "id": 479
     },
     {
@@ -9698,7 +9698,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/highonlife2/1x1_HighOnLife2_image500w.jpg",
       "id": 478
     },
     {
@@ -9715,7 +9715,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/oarprh1gh2fc47pwdhkv",
       "id": 480
     },
     {
@@ -9732,7 +9732,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hitmanworldofassassinationsignatureedition/2x1_NSwitch2_HitmanWolrdOfAssass_image500w.jpg",
       "id": 481
     },
     {
@@ -9749,7 +9749,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_HappyHoarder_image500w.jpg",
       "id": 483
     },
     {
@@ -9766,7 +9766,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hogwartslegacy/2x1_NSwitch2_HogwartsLegacy_image500w.jpg",
       "id": 484
     },
     {
@@ -9783,7 +9783,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/qswhn5zalkqvurxxgbht",
       "id": 487
     },
     {
@@ -9800,7 +9800,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/vjvntzf5mkx03p4fdd4s",
       "id": 488
     },
     {
@@ -9851,7 +9851,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/homurathecrimsonwarriors/1x1_HomuraTheCrimsonWarriors_image500w.jpg",
       "id": 491
     },
     {
@@ -9885,7 +9885,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/etzyagcinaeheqcoqacy",
       "id": 493
     },
     {
@@ -9902,7 +9902,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/dxwjt9d7ntle4in4p4hj",
       "id": 494
     },
     {
@@ -9919,7 +9919,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pzptus0bxgv1ymdz3qv7",
       "id": 495
     },
     {
@@ -10004,7 +10004,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/hyrulewarriorsageofimprisonment/1x1_NSwitch2_HWAoI_GB_en_image500w.jpg",
       "id": 504
     },
     {
@@ -10021,7 +10021,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/jg6ejgfkdt3aw5esz8te",
       "id": 505
     },
     {
@@ -10055,7 +10055,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/1x1_InazumaElevenVictoryRoadNS2E_EN_image500w.jpg",
       "id": 506
     },
     {
@@ -10072,7 +10072,7 @@
       "formats": {},
       "editions": {},
       "note": "Japan / Asia focus",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inazumaelevenvictoryroadns2e/1x1_InazumaElevenVictoryRoadNS2E_EN_image500w.jpg",
       "id": 507
     },
     {
@@ -10089,7 +10089,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/indianajonesandthegreatcircle/1x1_IndianaJonesAndTheGreatCircle_EN_image500w.jpg",
       "id": 508
     },
     {
@@ -10106,7 +10106,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ibpwbdimbqjn1asc9qfx",
       "id": 509
     },
     {
@@ -10123,7 +10123,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/etzyagcinaeheqcoqacy",
       "id": 510
     },
     {
@@ -10140,7 +10140,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/em1gsnxoc0u3b7xb7pjw",
       "id": 511
     },
     {
@@ -10157,7 +10157,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/inkonbinionestoremanystories/1x1_InKonbiniOneStoreManyStories_image500w.jpg",
       "id": 512
     },
     {
@@ -10191,7 +10191,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/ira/1x1_Ira_image500w.jpg",
       "id": 514
     },
     {
@@ -10208,7 +10208,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/isekairondons2e/1x1_IsekaiRondoNS2E_image500w.jpg",
       "id": 515
     },
     {
@@ -10225,7 +10225,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/isekaivillainnintendoswitch2edition/1x1_IsekaiVillainNintendoSwitch2Edition_image500w.jpg",
       "id": 516
     },
     {
@@ -10242,7 +10242,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pxxx3wborquxo8wirhhr",
       "id": 517
     },
     {
@@ -10259,7 +10259,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/pxxx3wborquxo8wirhhr",
       "id": 518
     },
     {
@@ -10276,7 +10276,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/ouzuvrgjniumxeqh2n6c",
       "id": 519
     },
     {
@@ -10293,7 +10293,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://img-eshop.cdn.nintendo.net/i/a6d20328323e45a6c04e8d2c1c29b316b126eb29250e2852df1d565179959788.jpg",
       "id": 979
     },
     {
@@ -10310,7 +10310,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/urx64zh6diidzimizqf6",
       "id": 520
     },
     {
@@ -10327,7 +10327,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/bbr3asxebkiybltrzlt9",
       "id": 521
     },
     {
@@ -10344,7 +10344,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/jotunnslayerhordesofhel/1x1_JotunnslayerHordesOfHel_image500w.jpg",
       "id": 522
     },
     {
@@ -10361,7 +10361,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_JujutsuKaisenCursedClash_image500w.jpg",
       "id": 523
     },
     {
@@ -10378,7 +10378,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wo1drex6tmifivzo3jpi",
       "id": 524
     },
     {
@@ -10395,7 +10395,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/junkster/1x1_Junkster_image500w.jpg",
       "id": 525
     },
     {
@@ -10412,7 +10412,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/r1aegjps1ibak379t5r6",
       "id": 526
     },
     {
@@ -10429,7 +10429,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/justdancedecadesofhitsnintendoswitch2edition/1x1_JustDanceDecadesOfHitsNintendoSwitch2Edition_image500w.jpg",
       "id": 527
     },
     {
@@ -10463,7 +10463,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/kemonoteatime/1x1_KemonoTeatime_image500w.jpg",
       "id": 529
     },
     {
@@ -10480,7 +10480,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kenabridgeofspirits/1x1_KenaBridgeOfSpirits_image500w.jpg",
       "id": 530
     },
     {
@@ -10497,7 +10497,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/m0ahwhd4f866l06nclrz",
       "id": 531
     },
     {
@@ -10531,7 +10531,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_KingdomComeDeliveranceRoyalEdition_image500w.jpg",
       "id": 533
     },
     {
@@ -10548,7 +10548,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kingdomheartsiiireminddlc/1x1_KingdomHeartsIIIReMindDLC_image500w.jpg",
       "id": 538
     },
     {
@@ -10565,7 +10565,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kingdomheartshd1525remix/1x1_KingdomHeartsHD1525Remix_image500w.jpg",
       "id": 534
     },
     {
@@ -10582,7 +10582,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kingdomheartshd28finalchapter/1x1_KingdomHeartsHD28FinalChapter_image500w.jpg",
       "id": 535
     },
     {
@@ -10599,7 +10599,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kingdomheartscollectioni_iii/1x1_KingdomHeartsCollectionI_III_image500w.jpg",
       "id": 536
     },
     {
@@ -10616,7 +10616,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kingdomheartsiv/1x1_KingdomHeartsIV_image500w.jpg",
       "id": 537
     },
     {
@@ -10633,7 +10633,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kingdomsreturntimeeatingfruitandtheancientmonsterns2e/1x1_KingdomsReturnTimeEatingFruitAndTheAncientMonsterNS2E_image500w.jpg",
       "id": 539
     },
     {
@@ -10650,7 +10650,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/btdiq4mfthue1dyjj3rd",
       "id": 540
     },
     {
@@ -10667,7 +10667,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_air_riders/1x1_NSwitch2_KirbyAirRiders_02_image500w.jpg",
       "id": 541
     },
     {
@@ -10684,7 +10684,7 @@
       "formats": {},
       "editions": {},
       "note": "Includes new Star-Crossed World DLC expansion",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirby_and_the_forgotten_land_nintendo_switch_2_edition_star_crossed_world/2x1_NSwitch2_KirbyForgottenLandNS2EdSCW_GB_en_image500w.jpg",
       "id": 542
     },
     {
@@ -10701,7 +10701,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kirbyandtheworldbeyond/1x1_NSwitch2_KirbyATWB_BASE_image500w.jpg",
       "id": 543
     },
     {
@@ -10718,7 +10718,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TheJourneyDownTrilogy_image500w.jpg",
       "id": 545
     },
     {
@@ -10752,7 +10752,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kokutoto/1x1_Kokutoto_image500w.jpg",
       "id": 547
     },
     {
@@ -10769,7 +10769,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/xoumsyazdxhm3t58fhyv",
       "id": 548
     },
     {
@@ -10786,7 +10786,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kunitsugamipathofthegoddess/2x1_KunitsuGamiPathOfTheGoddess_image500w.jpg",
       "id": 549
     },
     {
@@ -10803,7 +10803,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kuukiyomi4consideritnintendoswitch2edition/1x1_Kuukiyomi4ConsiderItNintendoSwitch2Edition_image500w.jpg",
       "id": 550
     },
     {
@@ -10820,7 +10820,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/kyotoxanadu/1x1_KyotoXanadu_image500w.jpg",
       "id": 551
     },
     {
@@ -10837,7 +10837,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Lake_image500w.jpg",
       "id": 552
     },
     {
@@ -10854,7 +10854,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/thelastsalvagesquad/1x1_TheLastSalvageSquad_image500w.jpg",
       "id": 980
     },
     {
@@ -10871,7 +10871,7 @@
       "formats": {},
       "editions": {},
       "note": "",
-      "art": null,
+      "art": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/layersoffearthefinalmasterpieceedition/1x1_LayersOfFearTheFinalMasterpieceEdition_image500w.jpg",
       "id": 553
     },
     {
